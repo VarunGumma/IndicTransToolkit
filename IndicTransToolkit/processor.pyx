@@ -266,13 +266,14 @@ cdef class IndicProcessor:
             self._OTHER_PATTERN,
         ]
         cdef object pattern
-        cdef set matches
+        cdef list matches
         cdef str match
         cdef str base_placeholder
         cdef int i
 
         for pattern in patterns:
-            matches = set(pattern.findall(text))
+            # dict.fromkeys keeps first-seen order, so placeholder numbering does not depend on PYTHONHASHSEED
+            matches = list(dict.fromkeys(pattern.findall(text)))
             for match in matches:
                 # Additional checks
                 if pattern is self._URL_PATTERN:
