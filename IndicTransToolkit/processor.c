@@ -1507,7 +1507,7 @@ struct __pyx_opt_args_17IndicTransToolkit_9processor_14IndicProcessor__postproce
 struct __pyx_opt_args_17IndicTransToolkit_9processor_14IndicProcessor_preprocess_batch;
 struct __pyx_opt_args_17IndicTransToolkit_9processor_14IndicProcessor_postprocess_batch;
 
-/* "IndicTransToolkit/processor.pyx":413
+/* "IndicTransToolkit/processor.pyx":414
  * 
  *     # Internal Method: Postprocess a Single Sentence
  *     cdef str _postprocess(self, object sent, str lang, dict placeholder_entity_map=None) except *:             # <<<<<<<<<<<<<<
@@ -1519,7 +1519,7 @@ struct __pyx_opt_args_17IndicTransToolkit_9processor_14IndicProcessor__postproce
   PyObject *placeholder_entity_map;
 };
 
-/* "IndicTransToolkit/processor.pyx":464
+/* "IndicTransToolkit/processor.pyx":465
  * 
  *     # Exposed Method: Preprocess a Batch of Sentences
  *     cpdef list preprocess_batch(             # <<<<<<<<<<<<<<
@@ -1533,7 +1533,7 @@ struct __pyx_opt_args_17IndicTransToolkit_9processor_14IndicProcessor_preprocess
   int visualize;
 };
 
-/* "IndicTransToolkit/processor.pyx":494
+/* "IndicTransToolkit/processor.pyx":495
  * 
  *     # Exposed Method: Postprocess a Batch of Sentences
  *     cpdef list postprocess_batch(             # <<<<<<<<<<<<<<
@@ -2169,14 +2169,6 @@ static CYTHON_INLINE PyObject* __Pyx_CallUnboundCMethod0(__Pyx_CachedCFunction* 
 #else
 #define __Pyx_CallUnboundCMethod0(cfunc, self)  __Pyx__CallUnboundCMethod0(cfunc, self)
 #endif
-
-/* set_iter.proto */
-static CYTHON_INLINE PyObject* __Pyx_set_iterator(PyObject* iterable, int is_set,
-                                                  Py_ssize_t* p_orig_length, int* p_source_is_set);
-static CYTHON_INLINE int __Pyx_set_iter_next(
-        PyObject* iter_obj, Py_ssize_t orig_length,
-        Py_ssize_t* ppos, PyObject **value,
-        int source_is_set);
 
 /* BuildPyUnicode.proto */
 static PyObject* __Pyx_PyUnicode_BuildFromAscii(Py_ssize_t ulength, const char* chars, int clength,
@@ -2815,6 +2807,7 @@ static const char __pyx_k_bho_Deva[] = "bho_Deva";
 static const char __pyx_k_brx_Deva[] = "brx_Deva";
 static const char __pyx_k_doi_Deva[] = "doi_Deva";
 static const char __pyx_k_eng_Latn[] = "eng_Latn";
+static const char __pyx_k_fromkeys[] = "fromkeys";
 static const char __pyx_k_getstate[] = "__getstate__";
 static const char __pyx_k_gom_Deva[] = "gom_Deva";
 static const char __pyx_k_gon_Deva[] = "gon_Deva";
@@ -2961,7 +2954,7 @@ typedef struct {
   __Pyx_CachedCFunction __pyx_umethod_PyUnicode_Type__translate;
   PyObject *__pyx_tuple[9];
   PyObject *__pyx_codeobj_tab[5];
-  PyObject *__pyx_string_tab[364];
+  PyObject *__pyx_string_tab[365];
   PyObject *__pyx_int_0;
   PyObject *__pyx_int_1;
 /* #### Code section: module_state_contents ### */
@@ -3246,125 +3239,126 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_n_u_enumerate __pyx_string_tab[242]
 #define __pyx_n_u_escape __pyx_string_tab[243]
 #define __pyx_n_u_findall __pyx_string_tab[244]
-#define __pyx_n_u_func __pyx_string_tab[245]
-#define __pyx_kp_u_gc __pyx_string_tab[246]
-#define __pyx_n_u_get __pyx_string_tab[247]
-#define __pyx_n_u_get_normalizer __pyx_string_tab[248]
-#define __pyx_n_u_getstate __pyx_string_tab[249]
-#define __pyx_n_u_gom_Deva __pyx_string_tab[250]
-#define __pyx_n_u_gon_Deva __pyx_string_tab[251]
-#define __pyx_n_u_group __pyx_string_tab[252]
-#define __pyx_n_u_gu __pyx_string_tab[253]
-#define __pyx_n_u_guj_Gujr __pyx_string_tab[254]
-#define __pyx_n_u_hi __pyx_string_tab[255]
-#define __pyx_n_u_hin_Deva __pyx_string_tab[256]
-#define __pyx_n_u_hne_Deva __pyx_string_tab[257]
-#define __pyx_kp_u_id __pyx_string_tab[258]
-#define __pyx_kp_u_id_2 __pyx_string_tab[259]
-#define __pyx_kp_u_id_3 __pyx_string_tab[260]
-#define __pyx_kp_u_id_4 __pyx_string_tab[261]
-#define __pyx_kp_u_id_5 __pyx_string_tab[262]
-#define __pyx_n_u_indic_detokenize __pyx_string_tab[263]
-#define __pyx_n_u_indic_tokenize __pyx_string_tab[264]
-#define __pyx_n_u_indicnlp_normalize_indic_normali __pyx_string_tab[265]
-#define __pyx_n_u_indicnlp_tokenize __pyx_string_tab[266]
-#define __pyx_n_u_indicnlp_transliterate_unicode_t __pyx_string_tab[267]
-#define __pyx_n_u_inference __pyx_string_tab[268]
-#define __pyx_n_u_initializing __pyx_string_tab[269]
-#define __pyx_n_u_is_coroutine __pyx_string_tab[270]
-#define __pyx_n_u_is_target __pyx_string_tab[271]
-#define __pyx_kp_u_isenabled __pyx_string_tab[272]
-#define __pyx_n_u_items __pyx_string_tab[273]
-#define __pyx_n_u_kK __pyx_string_tab[274]
-#define __pyx_n_u_kan_Knda __pyx_string_tab[275]
-#define __pyx_n_u_kas_Arab __pyx_string_tab[276]
-#define __pyx_n_u_kas_Deva __pyx_string_tab[277]
-#define __pyx_n_u_kha_Latn __pyx_string_tab[278]
-#define __pyx_n_u_kn __pyx_string_tab[279]
-#define __pyx_n_u_lambda __pyx_string_tab[280]
-#define __pyx_n_u_lang __pyx_string_tab[281]
-#define __pyx_n_u_line __pyx_string_tab[282]
-#define __pyx_n_u_lus_Latn __pyx_string_tab[283]
-#define __pyx_n_u_m __pyx_string_tab[284]
-#define __pyx_n_u_mag_Deva __pyx_string_tab[285]
-#define __pyx_n_u_mai_Deva __pyx_string_tab[286]
-#define __pyx_n_u_main __pyx_string_tab[287]
-#define __pyx_n_u_mal_Mlym __pyx_string_tab[288]
-#define __pyx_n_u_mar_Deva __pyx_string_tab[289]
-#define __pyx_n_u_ml __pyx_string_tab[290]
-#define __pyx_n_u_mni_Beng __pyx_string_tab[291]
-#define __pyx_n_u_mni_Mtei __pyx_string_tab[292]
-#define __pyx_n_u_module __pyx_string_tab[293]
-#define __pyx_n_u_mr __pyx_string_tab[294]
-#define __pyx_kp_u_n __pyx_string_tab[295]
-#define __pyx_kp_u_n_2 __pyx_string_tab[296]
-#define __pyx_n_u_name __pyx_string_tab[297]
-#define __pyx_n_u_ne __pyx_string_tab[298]
-#define __pyx_kp_u_no_default___reduce___due_to_non __pyx_string_tab[299]
-#define __pyx_n_u_normalize __pyx_string_tab[300]
-#define __pyx_n_u_npi_Deva __pyx_string_tab[301]
-#define __pyx_n_u_num_return_sequences __pyx_string_tab[302]
-#define __pyx_n_u_or __pyx_string_tab[303]
-#define __pyx_n_u_ory __pyx_string_tab[304]
-#define __pyx_n_u_ory_Orya __pyx_string_tab[305]
-#define __pyx_n_u_pa __pyx_string_tab[306]
-#define __pyx_n_u_pan_Guru __pyx_string_tab[307]
-#define __pyx_n_u_pop __pyx_string_tab[308]
-#define __pyx_n_u_postprocess_batch __pyx_string_tab[309]
-#define __pyx_n_u_preprocess_batch __pyx_string_tab[310]
-#define __pyx_n_u_put __pyx_string_tab[311]
-#define __pyx_n_u_pyx_state __pyx_string_tab[312]
-#define __pyx_n_u_pyx_vtable __pyx_string_tab[313]
-#define __pyx_n_u_qualname __pyx_string_tab[314]
-#define __pyx_n_u_queue __pyx_string_tab[315]
-#define __pyx_kp_u_r __pyx_string_tab[316]
-#define __pyx_n_u_range __pyx_string_tab[317]
-#define __pyx_n_u_re __pyx_string_tab[318]
-#define __pyx_n_u_reduce __pyx_string_tab[319]
-#define __pyx_n_u_reduce_cython __pyx_string_tab[320]
-#define __pyx_n_u_reduce_ex __pyx_string_tab[321]
-#define __pyx_n_u_regex __pyx_string_tab[322]
-#define __pyx_n_u_replace __pyx_string_tab[323]
-#define __pyx_kp_u_s __pyx_string_tab[324]
-#define __pyx_kp_u_s_2 __pyx_string_tab[325]
-#define __pyx_kp_u_s_3 __pyx_string_tab[326]
-#define __pyx_kp_u_s_s __pyx_string_tab[327]
-#define __pyx_kp_u_s_s_2 __pyx_string_tab[328]
-#define __pyx_n_u_sacremoses __pyx_string_tab[329]
-#define __pyx_n_u_san_Deva __pyx_string_tab[330]
-#define __pyx_n_u_sat_Olck __pyx_string_tab[331]
-#define __pyx_n_u_self __pyx_string_tab[332]
-#define __pyx_n_u_sents __pyx_string_tab[333]
-#define __pyx_n_u_set_name __pyx_string_tab[334]
-#define __pyx_n_u_setstate __pyx_string_tab[335]
-#define __pyx_n_u_setstate_cython __pyx_string_tab[336]
-#define __pyx_n_u_snd_Arab __pyx_string_tab[337]
-#define __pyx_n_u_snd_Deva __pyx_string_tab[338]
-#define __pyx_n_u_spec __pyx_string_tab[339]
-#define __pyx_n_u_split __pyx_string_tab[340]
-#define __pyx_n_u_src_lang __pyx_string_tab[341]
-#define __pyx_kp_u_stringsource __pyx_string_tab[342]
-#define __pyx_n_u_strip __pyx_string_tab[343]
-#define __pyx_n_u_sub __pyx_string_tab[344]
-#define __pyx_n_u_ta __pyx_string_tab[345]
-#define __pyx_n_u_tam_Taml __pyx_string_tab[346]
-#define __pyx_n_u_te __pyx_string_tab[347]
-#define __pyx_n_u_tel_Telu __pyx_string_tab[348]
-#define __pyx_n_u_test __pyx_string_tab[349]
-#define __pyx_n_u_tgt_lang __pyx_string_tab[350]
-#define __pyx_n_u_tokenize __pyx_string_tab[351]
-#define __pyx_n_u_total __pyx_string_tab[352]
-#define __pyx_n_u_tqdm __pyx_string_tab[353]
-#define __pyx_n_u_translate __pyx_string_tab[354]
-#define __pyx_n_u_transliterate __pyx_string_tab[355]
-#define __pyx_n_u_trivial_detokenize __pyx_string_tab[356]
-#define __pyx_n_u_trivial_tokenize __pyx_string_tab[357]
-#define __pyx_n_u_typing __pyx_string_tab[358]
-#define __pyx_n_u_unit __pyx_string_tab[359]
-#define __pyx_n_u_unr_Deva __pyx_string_tab[360]
-#define __pyx_n_u_ur __pyx_string_tab[361]
-#define __pyx_n_u_urd_Arab __pyx_string_tab[362]
-#define __pyx_n_u_visualize __pyx_string_tab[363]
+#define __pyx_n_u_fromkeys __pyx_string_tab[245]
+#define __pyx_n_u_func __pyx_string_tab[246]
+#define __pyx_kp_u_gc __pyx_string_tab[247]
+#define __pyx_n_u_get __pyx_string_tab[248]
+#define __pyx_n_u_get_normalizer __pyx_string_tab[249]
+#define __pyx_n_u_getstate __pyx_string_tab[250]
+#define __pyx_n_u_gom_Deva __pyx_string_tab[251]
+#define __pyx_n_u_gon_Deva __pyx_string_tab[252]
+#define __pyx_n_u_group __pyx_string_tab[253]
+#define __pyx_n_u_gu __pyx_string_tab[254]
+#define __pyx_n_u_guj_Gujr __pyx_string_tab[255]
+#define __pyx_n_u_hi __pyx_string_tab[256]
+#define __pyx_n_u_hin_Deva __pyx_string_tab[257]
+#define __pyx_n_u_hne_Deva __pyx_string_tab[258]
+#define __pyx_kp_u_id __pyx_string_tab[259]
+#define __pyx_kp_u_id_2 __pyx_string_tab[260]
+#define __pyx_kp_u_id_3 __pyx_string_tab[261]
+#define __pyx_kp_u_id_4 __pyx_string_tab[262]
+#define __pyx_kp_u_id_5 __pyx_string_tab[263]
+#define __pyx_n_u_indic_detokenize __pyx_string_tab[264]
+#define __pyx_n_u_indic_tokenize __pyx_string_tab[265]
+#define __pyx_n_u_indicnlp_normalize_indic_normali __pyx_string_tab[266]
+#define __pyx_n_u_indicnlp_tokenize __pyx_string_tab[267]
+#define __pyx_n_u_indicnlp_transliterate_unicode_t __pyx_string_tab[268]
+#define __pyx_n_u_inference __pyx_string_tab[269]
+#define __pyx_n_u_initializing __pyx_string_tab[270]
+#define __pyx_n_u_is_coroutine __pyx_string_tab[271]
+#define __pyx_n_u_is_target __pyx_string_tab[272]
+#define __pyx_kp_u_isenabled __pyx_string_tab[273]
+#define __pyx_n_u_items __pyx_string_tab[274]
+#define __pyx_n_u_kK __pyx_string_tab[275]
+#define __pyx_n_u_kan_Knda __pyx_string_tab[276]
+#define __pyx_n_u_kas_Arab __pyx_string_tab[277]
+#define __pyx_n_u_kas_Deva __pyx_string_tab[278]
+#define __pyx_n_u_kha_Latn __pyx_string_tab[279]
+#define __pyx_n_u_kn __pyx_string_tab[280]
+#define __pyx_n_u_lambda __pyx_string_tab[281]
+#define __pyx_n_u_lang __pyx_string_tab[282]
+#define __pyx_n_u_line __pyx_string_tab[283]
+#define __pyx_n_u_lus_Latn __pyx_string_tab[284]
+#define __pyx_n_u_m __pyx_string_tab[285]
+#define __pyx_n_u_mag_Deva __pyx_string_tab[286]
+#define __pyx_n_u_mai_Deva __pyx_string_tab[287]
+#define __pyx_n_u_main __pyx_string_tab[288]
+#define __pyx_n_u_mal_Mlym __pyx_string_tab[289]
+#define __pyx_n_u_mar_Deva __pyx_string_tab[290]
+#define __pyx_n_u_ml __pyx_string_tab[291]
+#define __pyx_n_u_mni_Beng __pyx_string_tab[292]
+#define __pyx_n_u_mni_Mtei __pyx_string_tab[293]
+#define __pyx_n_u_module __pyx_string_tab[294]
+#define __pyx_n_u_mr __pyx_string_tab[295]
+#define __pyx_kp_u_n __pyx_string_tab[296]
+#define __pyx_kp_u_n_2 __pyx_string_tab[297]
+#define __pyx_n_u_name __pyx_string_tab[298]
+#define __pyx_n_u_ne __pyx_string_tab[299]
+#define __pyx_kp_u_no_default___reduce___due_to_non __pyx_string_tab[300]
+#define __pyx_n_u_normalize __pyx_string_tab[301]
+#define __pyx_n_u_npi_Deva __pyx_string_tab[302]
+#define __pyx_n_u_num_return_sequences __pyx_string_tab[303]
+#define __pyx_n_u_or __pyx_string_tab[304]
+#define __pyx_n_u_ory __pyx_string_tab[305]
+#define __pyx_n_u_ory_Orya __pyx_string_tab[306]
+#define __pyx_n_u_pa __pyx_string_tab[307]
+#define __pyx_n_u_pan_Guru __pyx_string_tab[308]
+#define __pyx_n_u_pop __pyx_string_tab[309]
+#define __pyx_n_u_postprocess_batch __pyx_string_tab[310]
+#define __pyx_n_u_preprocess_batch __pyx_string_tab[311]
+#define __pyx_n_u_put __pyx_string_tab[312]
+#define __pyx_n_u_pyx_state __pyx_string_tab[313]
+#define __pyx_n_u_pyx_vtable __pyx_string_tab[314]
+#define __pyx_n_u_qualname __pyx_string_tab[315]
+#define __pyx_n_u_queue __pyx_string_tab[316]
+#define __pyx_kp_u_r __pyx_string_tab[317]
+#define __pyx_n_u_range __pyx_string_tab[318]
+#define __pyx_n_u_re __pyx_string_tab[319]
+#define __pyx_n_u_reduce __pyx_string_tab[320]
+#define __pyx_n_u_reduce_cython __pyx_string_tab[321]
+#define __pyx_n_u_reduce_ex __pyx_string_tab[322]
+#define __pyx_n_u_regex __pyx_string_tab[323]
+#define __pyx_n_u_replace __pyx_string_tab[324]
+#define __pyx_kp_u_s __pyx_string_tab[325]
+#define __pyx_kp_u_s_2 __pyx_string_tab[326]
+#define __pyx_kp_u_s_3 __pyx_string_tab[327]
+#define __pyx_kp_u_s_s __pyx_string_tab[328]
+#define __pyx_kp_u_s_s_2 __pyx_string_tab[329]
+#define __pyx_n_u_sacremoses __pyx_string_tab[330]
+#define __pyx_n_u_san_Deva __pyx_string_tab[331]
+#define __pyx_n_u_sat_Olck __pyx_string_tab[332]
+#define __pyx_n_u_self __pyx_string_tab[333]
+#define __pyx_n_u_sents __pyx_string_tab[334]
+#define __pyx_n_u_set_name __pyx_string_tab[335]
+#define __pyx_n_u_setstate __pyx_string_tab[336]
+#define __pyx_n_u_setstate_cython __pyx_string_tab[337]
+#define __pyx_n_u_snd_Arab __pyx_string_tab[338]
+#define __pyx_n_u_snd_Deva __pyx_string_tab[339]
+#define __pyx_n_u_spec __pyx_string_tab[340]
+#define __pyx_n_u_split __pyx_string_tab[341]
+#define __pyx_n_u_src_lang __pyx_string_tab[342]
+#define __pyx_kp_u_stringsource __pyx_string_tab[343]
+#define __pyx_n_u_strip __pyx_string_tab[344]
+#define __pyx_n_u_sub __pyx_string_tab[345]
+#define __pyx_n_u_ta __pyx_string_tab[346]
+#define __pyx_n_u_tam_Taml __pyx_string_tab[347]
+#define __pyx_n_u_te __pyx_string_tab[348]
+#define __pyx_n_u_tel_Telu __pyx_string_tab[349]
+#define __pyx_n_u_test __pyx_string_tab[350]
+#define __pyx_n_u_tgt_lang __pyx_string_tab[351]
+#define __pyx_n_u_tokenize __pyx_string_tab[352]
+#define __pyx_n_u_total __pyx_string_tab[353]
+#define __pyx_n_u_tqdm __pyx_string_tab[354]
+#define __pyx_n_u_translate __pyx_string_tab[355]
+#define __pyx_n_u_transliterate __pyx_string_tab[356]
+#define __pyx_n_u_trivial_detokenize __pyx_string_tab[357]
+#define __pyx_n_u_trivial_tokenize __pyx_string_tab[358]
+#define __pyx_n_u_typing __pyx_string_tab[359]
+#define __pyx_n_u_unit __pyx_string_tab[360]
+#define __pyx_n_u_unr_Deva __pyx_string_tab[361]
+#define __pyx_n_u_ur __pyx_string_tab[362]
+#define __pyx_n_u_urd_Arab __pyx_string_tab[363]
+#define __pyx_n_u_visualize __pyx_string_tab[364]
 /* #### Code section: module_state_clear ### */
 #if CYTHON_USE_MODULE_STATE
 static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
@@ -3389,7 +3383,7 @@ static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_type_17IndicTransToolkit_9processor_IndicProcessor);
   for (int i=0; i<9; ++i) { Py_CLEAR(clear_module_state->__pyx_tuple[i]); }
   for (int i=0; i<5; ++i) { Py_CLEAR(clear_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<364; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<365; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
   Py_CLEAR(clear_module_state->__pyx_int_0);
   Py_CLEAR(clear_module_state->__pyx_int_1);
   return 0;
@@ -3416,7 +3410,7 @@ static CYTHON_SMALL_CODE int __pyx_m_traverse(PyObject *m, visitproc visit, void
   Py_VISIT(traverse_module_state->__pyx_type_17IndicTransToolkit_9processor_IndicProcessor);
   for (int i=0; i<9; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_tuple[i]); }
   for (int i=0; i<5; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<364; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<365; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_int_0);
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_int_1);
   return 0;
@@ -5587,19 +5581,17 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
   Py_ssize_t __pyx_t_2;
   PyObject *__pyx_t_3 = NULL;
   PyObject *__pyx_t_4 = NULL;
-  size_t __pyx_t_5;
-  Py_ssize_t __pyx_t_6;
-  Py_ssize_t __pyx_t_7;
-  int __pyx_t_8;
+  PyObject *__pyx_t_5 = NULL;
+  PyObject *__pyx_t_6 = NULL;
+  size_t __pyx_t_7;
+  Py_ssize_t __pyx_t_8;
   int __pyx_t_9;
-  int __pyx_t_10;
-  Py_ssize_t __pyx_t_11;
-  PyObject *__pyx_t_12 = NULL;
-  PyObject *__pyx_t_13[3];
-  Py_ssize_t __pyx_t_14;
-  PyObject *__pyx_t_15[4];
-  PyObject *__pyx_t_16 = NULL;
-  PyObject *__pyx_t_17[5];
+  Py_ssize_t __pyx_t_10;
+  PyObject *__pyx_t_11[3];
+  Py_ssize_t __pyx_t_12;
+  int __pyx_t_13;
+  PyObject *__pyx_t_14[4];
+  PyObject *__pyx_t_15[5];
   int __pyx_lineno = 0;
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
@@ -5655,8 +5647,8 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
  *         cdef int i
  * 
  *         for pattern in patterns:             # <<<<<<<<<<<<<<
- *             matches = set(pattern.findall(text))
- *             for match in matches:
+ *             # dict.fromkeys keeps first-seen order, so placeholder numbering does not depend on PYTHONHASHSEED
+ *             matches = list(dict.fromkeys(pattern.findall(text)))
 */
   __pyx_t_1 = __pyx_v_patterns; __Pyx_INCREF(__pyx_t_1);
   __pyx_t_2 = 0;
@@ -5675,62 +5667,76 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
     __Pyx_XDECREF_SET(__pyx_v_pattern, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":275
- * 
+    /* "IndicTransToolkit/processor.pyx":276
  *         for pattern in patterns:
- *             matches = set(pattern.findall(text))             # <<<<<<<<<<<<<<
+ *             # dict.fromkeys keeps first-seen order, so placeholder numbering does not depend on PYTHONHASHSEED
+ *             matches = list(dict.fromkeys(pattern.findall(text)))             # <<<<<<<<<<<<<<
  *             for match in matches:
  *                 # Additional checks
 */
-    __pyx_t_4 = __pyx_v_pattern;
+    __pyx_t_4 = ((PyObject *)(&PyDict_Type));
     __Pyx_INCREF(__pyx_t_4);
-    __pyx_t_5 = 0;
+    __pyx_t_6 = __pyx_v_pattern;
+    __Pyx_INCREF(__pyx_t_6);
+    __pyx_t_7 = 0;
     {
-      PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_v_text};
-      __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_findall, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_v_text};
+      __pyx_t_5 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_findall, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 276, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_5);
+    }
+    __pyx_t_7 = 0;
+    {
+      PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_t_5};
+      __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_fromkeys, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 275, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 276, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
-    __pyx_t_4 = PySet_New(__pyx_t_3); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 275, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_4);
+    __pyx_t_5 = __Pyx_PySequence_ListKeepNew(__pyx_t_3); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 276, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_5);
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    __Pyx_XDECREF_SET(__pyx_v_matches, ((PyObject*)__pyx_t_4));
-    __pyx_t_4 = 0;
+    __Pyx_XDECREF_SET(__pyx_v_matches, ((PyObject*)__pyx_t_5));
+    __pyx_t_5 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":276
- *         for pattern in patterns:
- *             matches = set(pattern.findall(text))
+    /* "IndicTransToolkit/processor.pyx":277
+ *             # dict.fromkeys keeps first-seen order, so placeholder numbering does not depend on PYTHONHASHSEED
+ *             matches = list(dict.fromkeys(pattern.findall(text)))
  *             for match in matches:             # <<<<<<<<<<<<<<
  *                 # Additional checks
  *                 if pattern is self._URL_PATTERN:
 */
-    __pyx_t_6 = 0;
-    __pyx_t_3 = __Pyx_set_iterator(__pyx_v_matches, 1, (&__pyx_t_7), (&__pyx_t_8)); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 276, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_3);
-    __Pyx_XDECREF(__pyx_t_4);
-    __pyx_t_4 = __pyx_t_3;
-    __pyx_t_3 = 0;
-    while (1) {
-      __pyx_t_9 = __Pyx_set_iter_next(__pyx_t_4, __pyx_t_7, &__pyx_t_6, &__pyx_t_3, __pyx_t_8);
-      if (unlikely(__pyx_t_9 == 0)) break;
-      if (unlikely(__pyx_t_9 == -1)) __PYX_ERR(0, 276, __pyx_L1_error)
+    __pyx_t_5 = __pyx_v_matches; __Pyx_INCREF(__pyx_t_5);
+    __pyx_t_8 = 0;
+    for (;;) {
+      {
+        Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_5);
+        #if !CYTHON_ASSUME_SAFE_SIZE
+        if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 277, __pyx_L1_error)
+        #endif
+        if (__pyx_t_8 >= __pyx_temp) break;
+      }
+      __pyx_t_3 = __Pyx_PyList_GetItemRef(__pyx_t_5, __pyx_t_8);
+      ++__pyx_t_8;
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 277, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      if (!(likely(PyUnicode_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_3))) __PYX_ERR(0, 276, __pyx_L1_error)
+      if (!(likely(PyUnicode_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_3))) __PYX_ERR(0, 277, __pyx_L1_error)
       __Pyx_XDECREF_SET(__pyx_v_match, ((PyObject*)__pyx_t_3));
       __pyx_t_3 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":278
+      /* "IndicTransToolkit/processor.pyx":279
  *             for match in matches:
  *                 # Additional checks
  *                 if pattern is self._URL_PATTERN:             # <<<<<<<<<<<<<<
  *                     if len(match.replace(".", "")) < 4:
  *                         continue
 */
-      __pyx_t_10 = (__pyx_v_pattern == __pyx_v_self->_URL_PATTERN);
-      if (__pyx_t_10) {
+      __pyx_t_9 = (__pyx_v_pattern == __pyx_v_self->_URL_PATTERN);
+      if (__pyx_t_9) {
 
-        /* "IndicTransToolkit/processor.pyx":279
+        /* "IndicTransToolkit/processor.pyx":280
  *                 # Additional checks
  *                 if pattern is self._URL_PATTERN:
  *                     if len(match.replace(".", "")) < 4:             # <<<<<<<<<<<<<<
@@ -5739,16 +5745,16 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
 */
         if (unlikely(__pyx_v_match == Py_None)) {
           PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "replace");
-          __PYX_ERR(0, 279, __pyx_L1_error)
+          __PYX_ERR(0, 280, __pyx_L1_error)
         }
-        __pyx_t_3 = PyUnicode_Replace(__pyx_v_match, __pyx_mstate_global->__pyx_kp_u__143, __pyx_mstate_global->__pyx_kp_u__103, -1L); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 279, __pyx_L1_error)
+        __pyx_t_3 = PyUnicode_Replace(__pyx_v_match, __pyx_mstate_global->__pyx_kp_u__143, __pyx_mstate_global->__pyx_kp_u__103, -1L); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 280, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_11 = __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3); if (unlikely(__pyx_t_11 == ((Py_ssize_t)-1))) __PYX_ERR(0, 279, __pyx_L1_error)
+        __pyx_t_10 = __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3); if (unlikely(__pyx_t_10 == ((Py_ssize_t)-1))) __PYX_ERR(0, 280, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        __pyx_t_10 = (__pyx_t_11 < 4);
-        if (__pyx_t_10) {
+        __pyx_t_9 = (__pyx_t_10 < 4);
+        if (__pyx_t_9) {
 
-          /* "IndicTransToolkit/processor.pyx":280
+          /* "IndicTransToolkit/processor.pyx":281
  *                 if pattern is self._URL_PATTERN:
  *                     if len(match.replace(".", "")) < 4:
  *                         continue             # <<<<<<<<<<<<<<
@@ -5757,7 +5763,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
 */
           goto __pyx_L5_continue;
 
-          /* "IndicTransToolkit/processor.pyx":279
+          /* "IndicTransToolkit/processor.pyx":280
  *                 # Additional checks
  *                 if pattern is self._URL_PATTERN:
  *                     if len(match.replace(".", "")) < 4:             # <<<<<<<<<<<<<<
@@ -5766,7 +5772,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
 */
         }
 
-        /* "IndicTransToolkit/processor.pyx":278
+        /* "IndicTransToolkit/processor.pyx":279
  *             for match in matches:
  *                 # Additional checks
  *                 if pattern is self._URL_PATTERN:             # <<<<<<<<<<<<<<
@@ -5775,17 +5781,17 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
 */
       }
 
-      /* "IndicTransToolkit/processor.pyx":281
+      /* "IndicTransToolkit/processor.pyx":282
  *                     if len(match.replace(".", "")) < 4:
  *                         continue
  *                 if pattern is self._NUMERAL_PATTERN:             # <<<<<<<<<<<<<<
  *                     if len(match.replace(" ", "").replace(".", "").replace(":", "")) < 4:
  *                         continue
 */
-      __pyx_t_10 = (__pyx_v_pattern == __pyx_v_self->_NUMERAL_PATTERN);
-      if (__pyx_t_10) {
+      __pyx_t_9 = (__pyx_v_pattern == __pyx_v_self->_NUMERAL_PATTERN);
+      if (__pyx_t_9) {
 
-        /* "IndicTransToolkit/processor.pyx":282
+        /* "IndicTransToolkit/processor.pyx":283
  *                         continue
  *                 if pattern is self._NUMERAL_PATTERN:
  *                     if len(match.replace(" ", "").replace(".", "").replace(":", "")) < 4:             # <<<<<<<<<<<<<<
@@ -5794,22 +5800,22 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
 */
         if (unlikely(__pyx_v_match == Py_None)) {
           PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "replace");
-          __PYX_ERR(0, 282, __pyx_L1_error)
+          __PYX_ERR(0, 283, __pyx_L1_error)
         }
-        __pyx_t_3 = PyUnicode_Replace(__pyx_v_match, __pyx_mstate_global->__pyx_kp_u__142, __pyx_mstate_global->__pyx_kp_u__103, -1L); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 282, __pyx_L1_error)
+        __pyx_t_3 = PyUnicode_Replace(__pyx_v_match, __pyx_mstate_global->__pyx_kp_u__142, __pyx_mstate_global->__pyx_kp_u__103, -1L); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 283, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_12 = PyUnicode_Replace(((PyObject*)__pyx_t_3), __pyx_mstate_global->__pyx_kp_u__143, __pyx_mstate_global->__pyx_kp_u__103, -1L); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 282, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
+        __pyx_t_4 = PyUnicode_Replace(((PyObject*)__pyx_t_3), __pyx_mstate_global->__pyx_kp_u__143, __pyx_mstate_global->__pyx_kp_u__103, -1L); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 283, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        __pyx_t_3 = PyUnicode_Replace(((PyObject*)__pyx_t_12), __pyx_mstate_global->__pyx_kp_u__106, __pyx_mstate_global->__pyx_kp_u__103, -1L); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 282, __pyx_L1_error)
+        __pyx_t_3 = PyUnicode_Replace(((PyObject*)__pyx_t_4), __pyx_mstate_global->__pyx_kp_u__106, __pyx_mstate_global->__pyx_kp_u__103, -1L); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 283, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-        __pyx_t_11 = __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3); if (unlikely(__pyx_t_11 == ((Py_ssize_t)-1))) __PYX_ERR(0, 282, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+        __pyx_t_10 = __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3); if (unlikely(__pyx_t_10 == ((Py_ssize_t)-1))) __PYX_ERR(0, 283, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        __pyx_t_10 = (__pyx_t_11 < 4);
-        if (__pyx_t_10) {
+        __pyx_t_9 = (__pyx_t_10 < 4);
+        if (__pyx_t_9) {
 
-          /* "IndicTransToolkit/processor.pyx":283
+          /* "IndicTransToolkit/processor.pyx":284
  *                 if pattern is self._NUMERAL_PATTERN:
  *                     if len(match.replace(" ", "").replace(".", "").replace(":", "")) < 4:
  *                         continue             # <<<<<<<<<<<<<<
@@ -5818,7 +5824,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
 */
           goto __pyx_L5_continue;
 
-          /* "IndicTransToolkit/processor.pyx":282
+          /* "IndicTransToolkit/processor.pyx":283
  *                         continue
  *                 if pattern is self._NUMERAL_PATTERN:
  *                     if len(match.replace(" ", "").replace(".", "").replace(":", "")) < 4:             # <<<<<<<<<<<<<<
@@ -5827,7 +5833,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
 */
         }
 
-        /* "IndicTransToolkit/processor.pyx":281
+        /* "IndicTransToolkit/processor.pyx":282
  *                     if len(match.replace(".", "")) < 4:
  *                         continue
  *                 if pattern is self._NUMERAL_PATTERN:             # <<<<<<<<<<<<<<
@@ -5836,349 +5842,349 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
 */
       }
 
-      /* "IndicTransToolkit/processor.pyx":285
+      /* "IndicTransToolkit/processor.pyx":286
  *                         continue
  * 
  *                 base_placeholder = f"<ID{serial_no}>"             # <<<<<<<<<<<<<<
  *                 # Map various placeholder formats to the matched text
  *                 placeholder_entity_map[f"<ID{serial_no}>"] = match
 */
-      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 285, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 286, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_ID;
-      __pyx_t_13[1] = __pyx_t_3;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__144;
-      __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 1, 127);
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 285, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_ID;
+      __pyx_t_11[1] = __pyx_t_3;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__144;
+      __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 1, 127);
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 286, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-      __Pyx_XDECREF_SET(__pyx_v_base_placeholder, ((PyObject*)__pyx_t_12));
-      __pyx_t_12 = 0;
+      __Pyx_XDECREF_SET(__pyx_v_base_placeholder, ((PyObject*)__pyx_t_4));
+      __pyx_t_4 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":287
+      /* "IndicTransToolkit/processor.pyx":288
  *                 base_placeholder = f"<ID{serial_no}>"
  *                 # Map various placeholder formats to the matched text
  *                 placeholder_entity_map[f"<ID{serial_no}>"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"< ID{serial_no} >"] = match
  *                 placeholder_entity_map[f"[ID{serial_no}]"] = match
 */
-      __pyx_t_12 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 287, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_ID;
-      __pyx_t_13[1] = __pyx_t_12;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__144;
-      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + 1, 127);
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 287, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 288, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_ID;
+      __pyx_t_11[1] = __pyx_t_4;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__144;
+      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + 1, 127);
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 288, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 287, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 288, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":288
+      /* "IndicTransToolkit/processor.pyx":289
  *                 # Map various placeholder formats to the matched text
  *                 placeholder_entity_map[f"<ID{serial_no}>"] = match
  *                 placeholder_entity_map[f"< ID{serial_no} >"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"[ID{serial_no}]"] = match
  *                 placeholder_entity_map[f"[ ID{serial_no} ]"] = match
 */
-      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 288, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 289, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_ID_2;
-      __pyx_t_13[1] = __pyx_t_3;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__145;
-      __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 288, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_ID_2;
+      __pyx_t_11[1] = __pyx_t_3;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__145;
+      __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 289, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 288, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 289, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":289
+      /* "IndicTransToolkit/processor.pyx":290
  *                 placeholder_entity_map[f"<ID{serial_no}>"] = match
  *                 placeholder_entity_map[f"< ID{serial_no} >"] = match
  *                 placeholder_entity_map[f"[ID{serial_no}]"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"[ ID{serial_no} ]"] = match
  *                 placeholder_entity_map[f"[ID {serial_no}]"] = match
 */
-      __pyx_t_12 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 289, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_ID_3;
-      __pyx_t_13[1] = __pyx_t_12;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__146;
-      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + 1, 127);
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 289, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 290, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_ID_3;
+      __pyx_t_11[1] = __pyx_t_4;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__146;
+      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + 1, 127);
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 290, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 289, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 290, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":290
+      /* "IndicTransToolkit/processor.pyx":291
  *                 placeholder_entity_map[f"< ID{serial_no} >"] = match
  *                 placeholder_entity_map[f"[ID{serial_no}]"] = match
  *                 placeholder_entity_map[f"[ ID{serial_no} ]"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"[ID {serial_no}]"] = match
  *                 placeholder_entity_map[f"<ID{serial_no}]"] = match
 */
-      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 290, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 291, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_ID_4;
-      __pyx_t_13[1] = __pyx_t_3;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__147;
-      __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 290, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_ID_4;
+      __pyx_t_11[1] = __pyx_t_3;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__147;
+      __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 291, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 290, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 291, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":291
+      /* "IndicTransToolkit/processor.pyx":292
  *                 placeholder_entity_map[f"[ID{serial_no}]"] = match
  *                 placeholder_entity_map[f"[ ID{serial_no} ]"] = match
  *                 placeholder_entity_map[f"[ID {serial_no}]"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"<ID{serial_no}]"] = match
  *                 placeholder_entity_map[f"< ID{serial_no}]"] = match
 */
-      __pyx_t_12 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 291, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_ID_5;
-      __pyx_t_13[1] = __pyx_t_12;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__146;
-      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + 1, 127);
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 291, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 292, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_ID_5;
+      __pyx_t_11[1] = __pyx_t_4;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__146;
+      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + 1, 127);
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 292, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 291, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 292, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":292
+      /* "IndicTransToolkit/processor.pyx":293
  *                 placeholder_entity_map[f"[ ID{serial_no} ]"] = match
  *                 placeholder_entity_map[f"[ID {serial_no}]"] = match
  *                 placeholder_entity_map[f"<ID{serial_no}]"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"< ID{serial_no}]"] = match
  *                 placeholder_entity_map[f"<ID{serial_no} ]"] = match
 */
-      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 292, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 293, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_ID;
-      __pyx_t_13[1] = __pyx_t_3;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__146;
-      __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 1, 127);
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 292, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_ID;
+      __pyx_t_11[1] = __pyx_t_3;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__146;
+      __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 1, 127);
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 293, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 292, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 293, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":293
+      /* "IndicTransToolkit/processor.pyx":294
  *                 placeholder_entity_map[f"[ID {serial_no}]"] = match
  *                 placeholder_entity_map[f"<ID{serial_no}]"] = match
  *                 placeholder_entity_map[f"< ID{serial_no}]"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"<ID{serial_no} ]"] = match
  * 
 */
-      __pyx_t_12 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 293, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_ID_2;
-      __pyx_t_13[1] = __pyx_t_12;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__146;
-      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + 1, 127);
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 293, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 294, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_ID_2;
+      __pyx_t_11[1] = __pyx_t_4;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__146;
+      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + 1, 127);
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 294, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 293, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 294, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":294
+      /* "IndicTransToolkit/processor.pyx":295
  *                 placeholder_entity_map[f"<ID{serial_no}]"] = match
  *                 placeholder_entity_map[f"< ID{serial_no}]"] = match
  *                 placeholder_entity_map[f"<ID{serial_no} ]"] = match             # <<<<<<<<<<<<<<
  * 
  *                 placeholder_entity_map[f"<id{serial_no}>"] = match
 */
-      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 294, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 295, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_ID;
-      __pyx_t_13[1] = __pyx_t_3;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__147;
-      __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 294, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_ID;
+      __pyx_t_11[1] = __pyx_t_3;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__147;
+      __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 295, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 294, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 295, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":296
+      /* "IndicTransToolkit/processor.pyx":297
  *                 placeholder_entity_map[f"<ID{serial_no} ]"] = match
  * 
  *                 placeholder_entity_map[f"<id{serial_no}>"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"< id{serial_no} >"] = match
  *                 placeholder_entity_map[f"[id{serial_no}]"] = match
 */
-      __pyx_t_12 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 296, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_id;
-      __pyx_t_13[1] = __pyx_t_12;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__144;
-      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + 1, 127);
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 296, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 297, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_id;
+      __pyx_t_11[1] = __pyx_t_4;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__144;
+      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + 1, 127);
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 297, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 296, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 297, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":297
+      /* "IndicTransToolkit/processor.pyx":298
  * 
  *                 placeholder_entity_map[f"<id{serial_no}>"] = match
  *                 placeholder_entity_map[f"< id{serial_no} >"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"[id{serial_no}]"] = match
  *                 placeholder_entity_map[f"[ id{serial_no} ]"] = match
 */
-      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 297, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 298, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_id_2;
-      __pyx_t_13[1] = __pyx_t_3;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__145;
-      __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 297, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_id_2;
+      __pyx_t_11[1] = __pyx_t_3;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__145;
+      __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 298, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 297, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 298, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":298
+      /* "IndicTransToolkit/processor.pyx":299
  *                 placeholder_entity_map[f"<id{serial_no}>"] = match
  *                 placeholder_entity_map[f"< id{serial_no} >"] = match
  *                 placeholder_entity_map[f"[id{serial_no}]"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"[ id{serial_no} ]"] = match
  *                 placeholder_entity_map[f"[id {serial_no}]"] = match
 */
-      __pyx_t_12 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 298, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_id_3;
-      __pyx_t_13[1] = __pyx_t_12;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__146;
-      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + 1, 127);
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 298, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 299, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_id_3;
+      __pyx_t_11[1] = __pyx_t_4;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__146;
+      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + 1, 127);
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 299, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 298, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 299, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":299
+      /* "IndicTransToolkit/processor.pyx":300
  *                 placeholder_entity_map[f"< id{serial_no} >"] = match
  *                 placeholder_entity_map[f"[id{serial_no}]"] = match
  *                 placeholder_entity_map[f"[ id{serial_no} ]"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"[id {serial_no}]"] = match
  *                 placeholder_entity_map[f"<id{serial_no}]"] = match
 */
-      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 299, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 300, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_id_4;
-      __pyx_t_13[1] = __pyx_t_3;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__147;
-      __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 299, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_id_4;
+      __pyx_t_11[1] = __pyx_t_3;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__147;
+      __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 300, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 299, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 300, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":300
+      /* "IndicTransToolkit/processor.pyx":301
  *                 placeholder_entity_map[f"[id{serial_no}]"] = match
  *                 placeholder_entity_map[f"[ id{serial_no} ]"] = match
  *                 placeholder_entity_map[f"[id {serial_no}]"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"<id{serial_no}]"] = match
  *                 placeholder_entity_map[f"< id{serial_no}]"] = match
 */
-      __pyx_t_12 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 300, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_id_5;
-      __pyx_t_13[1] = __pyx_t_12;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__146;
-      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + 1, 127);
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 300, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 301, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_id_5;
+      __pyx_t_11[1] = __pyx_t_4;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__146;
+      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + 1, 127);
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 301, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 300, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 301, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":301
+      /* "IndicTransToolkit/processor.pyx":302
  *                 placeholder_entity_map[f"[ id{serial_no} ]"] = match
  *                 placeholder_entity_map[f"[id {serial_no}]"] = match
  *                 placeholder_entity_map[f"<id{serial_no}]"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"< id{serial_no}]"] = match
  *                 placeholder_entity_map[f"<id{serial_no} ]"] = match
 */
-      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 301, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 302, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_id;
-      __pyx_t_13[1] = __pyx_t_3;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__146;
-      __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 1, 127);
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 301, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_id;
+      __pyx_t_11[1] = __pyx_t_3;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__146;
+      __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 1, 127);
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 302, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 301, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 302, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":302
+      /* "IndicTransToolkit/processor.pyx":303
  *                 placeholder_entity_map[f"[id {serial_no}]"] = match
  *                 placeholder_entity_map[f"<id{serial_no}]"] = match
  *                 placeholder_entity_map[f"< id{serial_no}]"] = match             # <<<<<<<<<<<<<<
  *                 placeholder_entity_map[f"<id{serial_no} ]"] = match
  * 
 */
-      __pyx_t_12 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 302, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_id_2;
-      __pyx_t_13[1] = __pyx_t_12;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__146;
-      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + 1, 127);
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 302, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 303, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_id_2;
+      __pyx_t_11[1] = __pyx_t_4;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__146;
+      __pyx_t_3 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 4 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + 1, 127);
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 303, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 302, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_3, __pyx_v_match) < 0))) __PYX_ERR(0, 303, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":303
+      /* "IndicTransToolkit/processor.pyx":304
  *                 placeholder_entity_map[f"<id{serial_no}]"] = match
  *                 placeholder_entity_map[f"< id{serial_no}]"] = match
  *                 placeholder_entity_map[f"<id{serial_no} ]"] = match             # <<<<<<<<<<<<<<
  * 
  *                 # Handle Indic failure cases
 */
-      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 303, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 304, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_13[0] = __pyx_mstate_global->__pyx_kp_u_id;
-      __pyx_t_13[1] = __pyx_t_3;
-      __pyx_t_13[2] = __pyx_mstate_global->__pyx_kp_u__147;
-      __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 303, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_12);
+      __pyx_t_11[0] = __pyx_mstate_global->__pyx_kp_u_id;
+      __pyx_t_11[1] = __pyx_t_3;
+      __pyx_t_11[2] = __pyx_mstate_global->__pyx_kp_u__147;
+      __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3) + 2, 127);
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 304, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 303, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+      if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 304, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":306
+      /* "IndicTransToolkit/processor.pyx":307
  * 
  *                 # Handle Indic failure cases
  *                 for i in range(len(self._INDIC_FAILURE_CASES)):             # <<<<<<<<<<<<<<
  *                     indic_case = self._INDIC_FAILURE_CASES[i]
  *                     placeholder_entity_map[f"<{indic_case}{serial_no}>"] = match
 */
-      __pyx_t_12 = __pyx_v_self->_INDIC_FAILURE_CASES;
-      __Pyx_INCREF(__pyx_t_12);
-      if (unlikely(__pyx_t_12 == Py_None)) {
+      __pyx_t_4 = __pyx_v_self->_INDIC_FAILURE_CASES;
+      __Pyx_INCREF(__pyx_t_4);
+      if (unlikely(__pyx_t_4 == Py_None)) {
         PyErr_SetString(PyExc_TypeError, "object of type 'NoneType' has no len()");
-        __PYX_ERR(0, 306, __pyx_L1_error)
+        __PYX_ERR(0, 307, __pyx_L1_error)
       }
-      __pyx_t_11 = __Pyx_PyList_GET_SIZE(__pyx_t_12); if (unlikely(__pyx_t_11 == ((Py_ssize_t)-1))) __PYX_ERR(0, 306, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-      __pyx_t_14 = __pyx_t_11;
-      for (__pyx_t_9 = 0; __pyx_t_9 < __pyx_t_14; __pyx_t_9+=1) {
-        __pyx_v_i = __pyx_t_9;
+      __pyx_t_10 = __Pyx_PyList_GET_SIZE(__pyx_t_4); if (unlikely(__pyx_t_10 == ((Py_ssize_t)-1))) __PYX_ERR(0, 307, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+      __pyx_t_12 = __pyx_t_10;
+      for (__pyx_t_13 = 0; __pyx_t_13 < __pyx_t_12; __pyx_t_13+=1) {
+        __pyx_v_i = __pyx_t_13;
 
-        /* "IndicTransToolkit/processor.pyx":307
+        /* "IndicTransToolkit/processor.pyx":308
  *                 # Handle Indic failure cases
  *                 for i in range(len(self._INDIC_FAILURE_CASES)):
  *                     indic_case = self._INDIC_FAILURE_CASES[i]             # <<<<<<<<<<<<<<
@@ -6187,267 +6193,267 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
 */
         if (unlikely(__pyx_v_self->_INDIC_FAILURE_CASES == Py_None)) {
           PyErr_SetString(PyExc_TypeError, "'NoneType' object is not subscriptable");
-          __PYX_ERR(0, 307, __pyx_L1_error)
+          __PYX_ERR(0, 308, __pyx_L1_error)
         }
-        __pyx_t_12 = __Pyx_PyList_GET_ITEM(__pyx_v_self->_INDIC_FAILURE_CASES, __pyx_v_i);
-        __Pyx_INCREF(__pyx_t_12);
-        __Pyx_XDECREF_SET(__pyx_v_indic_case, __pyx_t_12);
-        __pyx_t_12 = 0;
+        __pyx_t_4 = __Pyx_PyList_GET_ITEM(__pyx_v_self->_INDIC_FAILURE_CASES, __pyx_v_i);
+        __Pyx_INCREF(__pyx_t_4);
+        __Pyx_XDECREF_SET(__pyx_v_indic_case, __pyx_t_4);
+        __pyx_t_4 = 0;
 
-        /* "IndicTransToolkit/processor.pyx":308
+        /* "IndicTransToolkit/processor.pyx":309
  *                 for i in range(len(self._INDIC_FAILURE_CASES)):
  *                     indic_case = self._INDIC_FAILURE_CASES[i]
  *                     placeholder_entity_map[f"<{indic_case}{serial_no}>"] = match             # <<<<<<<<<<<<<<
  *                     placeholder_entity_map[f"< {indic_case}{serial_no} >"] = match
  *                     placeholder_entity_map[f"< {indic_case} {serial_no} >"] = match
 */
-        __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 308, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
-        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 308, __pyx_L1_error)
+        __pyx_t_4 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 309, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 309, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_15[0] = __pyx_mstate_global->__pyx_kp_u__148;
-        __pyx_t_15[1] = __pyx_t_12;
-        __pyx_t_15[2] = __pyx_t_3;
-        __pyx_t_15[3] = __pyx_mstate_global->__pyx_kp_u__144;
-        __pyx_t_16 = __Pyx_PyUnicode_Join(__pyx_t_15, 4, 1 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_12));
-        if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 308, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_16);
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+        __pyx_t_14[0] = __pyx_mstate_global->__pyx_kp_u__148;
+        __pyx_t_14[1] = __pyx_t_4;
+        __pyx_t_14[2] = __pyx_t_3;
+        __pyx_t_14[3] = __pyx_mstate_global->__pyx_kp_u__144;
+        __pyx_t_6 = __Pyx_PyUnicode_Join(__pyx_t_14, 4, 1 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_4));
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 309, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_16, __pyx_v_match) < 0))) __PYX_ERR(0, 308, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
+        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_6, __pyx_v_match) < 0))) __PYX_ERR(0, 309, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-        /* "IndicTransToolkit/processor.pyx":309
+        /* "IndicTransToolkit/processor.pyx":310
  *                     indic_case = self._INDIC_FAILURE_CASES[i]
  *                     placeholder_entity_map[f"<{indic_case}{serial_no}>"] = match
  *                     placeholder_entity_map[f"< {indic_case}{serial_no} >"] = match             # <<<<<<<<<<<<<<
  *                     placeholder_entity_map[f"< {indic_case} {serial_no} >"] = match
  *                     placeholder_entity_map[f"<{indic_case} {serial_no}]"] = match
 */
-        __pyx_t_16 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 309, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_16);
-        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 309, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 310, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 310, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_15[0] = __pyx_mstate_global->__pyx_kp_u__149;
-        __pyx_t_15[1] = __pyx_t_16;
-        __pyx_t_15[2] = __pyx_t_3;
-        __pyx_t_15[3] = __pyx_mstate_global->__pyx_kp_u__145;
-        __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_15, 4, 2 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_16) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_16));
-        if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 309, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
-        __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
+        __pyx_t_14[0] = __pyx_mstate_global->__pyx_kp_u__149;
+        __pyx_t_14[1] = __pyx_t_6;
+        __pyx_t_14[2] = __pyx_t_3;
+        __pyx_t_14[3] = __pyx_mstate_global->__pyx_kp_u__145;
+        __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_14, 4, 2 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_6) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_6));
+        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 310, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 309, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 310, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "IndicTransToolkit/processor.pyx":310
+        /* "IndicTransToolkit/processor.pyx":311
  *                     placeholder_entity_map[f"<{indic_case}{serial_no}>"] = match
  *                     placeholder_entity_map[f"< {indic_case}{serial_no} >"] = match
  *                     placeholder_entity_map[f"< {indic_case} {serial_no} >"] = match             # <<<<<<<<<<<<<<
  *                     placeholder_entity_map[f"<{indic_case} {serial_no}]"] = match
  *                     placeholder_entity_map[f"< {indic_case} {serial_no} ]"] = match
 */
-        __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 310, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
-        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 310, __pyx_L1_error)
+        __pyx_t_4 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 311, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 311, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_17[0] = __pyx_mstate_global->__pyx_kp_u__149;
-        __pyx_t_17[1] = __pyx_t_12;
-        __pyx_t_17[2] = __pyx_mstate_global->__pyx_kp_u__142;
-        __pyx_t_17[3] = __pyx_t_3;
-        __pyx_t_17[4] = __pyx_mstate_global->__pyx_kp_u__145;
-        __pyx_t_16 = __Pyx_PyUnicode_Join(__pyx_t_17, 5, 2 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + 1 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_12));
-        if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 310, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_16);
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+        __pyx_t_15[0] = __pyx_mstate_global->__pyx_kp_u__149;
+        __pyx_t_15[1] = __pyx_t_4;
+        __pyx_t_15[2] = __pyx_mstate_global->__pyx_kp_u__142;
+        __pyx_t_15[3] = __pyx_t_3;
+        __pyx_t_15[4] = __pyx_mstate_global->__pyx_kp_u__145;
+        __pyx_t_6 = __Pyx_PyUnicode_Join(__pyx_t_15, 5, 2 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + 1 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_4));
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 311, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_16, __pyx_v_match) < 0))) __PYX_ERR(0, 310, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
+        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_6, __pyx_v_match) < 0))) __PYX_ERR(0, 311, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-        /* "IndicTransToolkit/processor.pyx":311
+        /* "IndicTransToolkit/processor.pyx":312
  *                     placeholder_entity_map[f"< {indic_case}{serial_no} >"] = match
  *                     placeholder_entity_map[f"< {indic_case} {serial_no} >"] = match
  *                     placeholder_entity_map[f"<{indic_case} {serial_no}]"] = match             # <<<<<<<<<<<<<<
  *                     placeholder_entity_map[f"< {indic_case} {serial_no} ]"] = match
  *                     placeholder_entity_map[f"[{indic_case}{serial_no}]"] = match
 */
-        __pyx_t_16 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 311, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_16);
-        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 311, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 312, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 312, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_17[0] = __pyx_mstate_global->__pyx_kp_u__148;
-        __pyx_t_17[1] = __pyx_t_16;
-        __pyx_t_17[2] = __pyx_mstate_global->__pyx_kp_u__142;
-        __pyx_t_17[3] = __pyx_t_3;
-        __pyx_t_17[4] = __pyx_mstate_global->__pyx_kp_u__146;
-        __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_17, 5, 1 * 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_16) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_16));
-        if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 311, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
-        __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
+        __pyx_t_15[0] = __pyx_mstate_global->__pyx_kp_u__148;
+        __pyx_t_15[1] = __pyx_t_6;
+        __pyx_t_15[2] = __pyx_mstate_global->__pyx_kp_u__142;
+        __pyx_t_15[3] = __pyx_t_3;
+        __pyx_t_15[4] = __pyx_mstate_global->__pyx_kp_u__146;
+        __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_15, 5, 1 * 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_6) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_6));
+        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 312, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 311, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 312, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "IndicTransToolkit/processor.pyx":312
+        /* "IndicTransToolkit/processor.pyx":313
  *                     placeholder_entity_map[f"< {indic_case} {serial_no} >"] = match
  *                     placeholder_entity_map[f"<{indic_case} {serial_no}]"] = match
  *                     placeholder_entity_map[f"< {indic_case} {serial_no} ]"] = match             # <<<<<<<<<<<<<<
  *                     placeholder_entity_map[f"[{indic_case}{serial_no}]"] = match
  *                     placeholder_entity_map[f"[{indic_case} {serial_no}]"] = match
 */
-        __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 312, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
-        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 312, __pyx_L1_error)
+        __pyx_t_4 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 313, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 313, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_17[0] = __pyx_mstate_global->__pyx_kp_u__149;
-        __pyx_t_17[1] = __pyx_t_12;
-        __pyx_t_17[2] = __pyx_mstate_global->__pyx_kp_u__142;
-        __pyx_t_17[3] = __pyx_t_3;
-        __pyx_t_17[4] = __pyx_mstate_global->__pyx_kp_u__147;
-        __pyx_t_16 = __Pyx_PyUnicode_Join(__pyx_t_17, 5, 2 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + 1 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_12));
-        if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 312, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_16);
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+        __pyx_t_15[0] = __pyx_mstate_global->__pyx_kp_u__149;
+        __pyx_t_15[1] = __pyx_t_4;
+        __pyx_t_15[2] = __pyx_mstate_global->__pyx_kp_u__142;
+        __pyx_t_15[3] = __pyx_t_3;
+        __pyx_t_15[4] = __pyx_mstate_global->__pyx_kp_u__147;
+        __pyx_t_6 = __Pyx_PyUnicode_Join(__pyx_t_15, 5, 2 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + 1 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_4));
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 313, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_16, __pyx_v_match) < 0))) __PYX_ERR(0, 312, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
+        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_6, __pyx_v_match) < 0))) __PYX_ERR(0, 313, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-        /* "IndicTransToolkit/processor.pyx":313
+        /* "IndicTransToolkit/processor.pyx":314
  *                     placeholder_entity_map[f"<{indic_case} {serial_no}]"] = match
  *                     placeholder_entity_map[f"< {indic_case} {serial_no} ]"] = match
  *                     placeholder_entity_map[f"[{indic_case}{serial_no}]"] = match             # <<<<<<<<<<<<<<
  *                     placeholder_entity_map[f"[{indic_case} {serial_no}]"] = match
  *                     placeholder_entity_map[f"[ {indic_case}{serial_no} ]"] = match
 */
-        __pyx_t_16 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 313, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_16);
-        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 313, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 314, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 314, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_15[0] = __pyx_mstate_global->__pyx_kp_u__150;
-        __pyx_t_15[1] = __pyx_t_16;
-        __pyx_t_15[2] = __pyx_t_3;
-        __pyx_t_15[3] = __pyx_mstate_global->__pyx_kp_u__146;
-        __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_15, 4, 1 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_16) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_16));
-        if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 313, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
-        __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
+        __pyx_t_14[0] = __pyx_mstate_global->__pyx_kp_u__150;
+        __pyx_t_14[1] = __pyx_t_6;
+        __pyx_t_14[2] = __pyx_t_3;
+        __pyx_t_14[3] = __pyx_mstate_global->__pyx_kp_u__146;
+        __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_14, 4, 1 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_6) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_6));
+        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 314, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 313, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 314, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "IndicTransToolkit/processor.pyx":314
+        /* "IndicTransToolkit/processor.pyx":315
  *                     placeholder_entity_map[f"< {indic_case} {serial_no} ]"] = match
  *                     placeholder_entity_map[f"[{indic_case}{serial_no}]"] = match
  *                     placeholder_entity_map[f"[{indic_case} {serial_no}]"] = match             # <<<<<<<<<<<<<<
  *                     placeholder_entity_map[f"[ {indic_case}{serial_no} ]"] = match
  *                     placeholder_entity_map[f"[ {indic_case} {serial_no} ]"] = match
 */
-        __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 314, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
-        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 314, __pyx_L1_error)
+        __pyx_t_4 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 315, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 315, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_17[0] = __pyx_mstate_global->__pyx_kp_u__150;
-        __pyx_t_17[1] = __pyx_t_12;
-        __pyx_t_17[2] = __pyx_mstate_global->__pyx_kp_u__142;
-        __pyx_t_17[3] = __pyx_t_3;
-        __pyx_t_17[4] = __pyx_mstate_global->__pyx_kp_u__146;
-        __pyx_t_16 = __Pyx_PyUnicode_Join(__pyx_t_17, 5, 1 * 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_12));
-        if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 314, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_16);
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+        __pyx_t_15[0] = __pyx_mstate_global->__pyx_kp_u__150;
+        __pyx_t_15[1] = __pyx_t_4;
+        __pyx_t_15[2] = __pyx_mstate_global->__pyx_kp_u__142;
+        __pyx_t_15[3] = __pyx_t_3;
+        __pyx_t_15[4] = __pyx_mstate_global->__pyx_kp_u__146;
+        __pyx_t_6 = __Pyx_PyUnicode_Join(__pyx_t_15, 5, 1 * 3 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_4));
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 315, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_16, __pyx_v_match) < 0))) __PYX_ERR(0, 314, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
+        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_6, __pyx_v_match) < 0))) __PYX_ERR(0, 315, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-        /* "IndicTransToolkit/processor.pyx":315
+        /* "IndicTransToolkit/processor.pyx":316
  *                     placeholder_entity_map[f"[{indic_case}{serial_no}]"] = match
  *                     placeholder_entity_map[f"[{indic_case} {serial_no}]"] = match
  *                     placeholder_entity_map[f"[ {indic_case}{serial_no} ]"] = match             # <<<<<<<<<<<<<<
  *                     placeholder_entity_map[f"[ {indic_case} {serial_no} ]"] = match
  *                     placeholder_entity_map[f"{indic_case} {serial_no}"] = match
 */
-        __pyx_t_16 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 315, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_16);
-        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 315, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 316, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 316, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_15[0] = __pyx_mstate_global->__pyx_kp_u__151;
-        __pyx_t_15[1] = __pyx_t_16;
-        __pyx_t_15[2] = __pyx_t_3;
-        __pyx_t_15[3] = __pyx_mstate_global->__pyx_kp_u__147;
-        __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_15, 4, 2 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_16) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_16));
-        if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 315, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
-        __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
+        __pyx_t_14[0] = __pyx_mstate_global->__pyx_kp_u__151;
+        __pyx_t_14[1] = __pyx_t_6;
+        __pyx_t_14[2] = __pyx_t_3;
+        __pyx_t_14[3] = __pyx_mstate_global->__pyx_kp_u__147;
+        __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_14, 4, 2 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_6) + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_6));
+        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 316, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 315, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 316, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "IndicTransToolkit/processor.pyx":316
+        /* "IndicTransToolkit/processor.pyx":317
  *                     placeholder_entity_map[f"[{indic_case} {serial_no}]"] = match
  *                     placeholder_entity_map[f"[ {indic_case}{serial_no} ]"] = match
  *                     placeholder_entity_map[f"[ {indic_case} {serial_no} ]"] = match             # <<<<<<<<<<<<<<
  *                     placeholder_entity_map[f"{indic_case} {serial_no}"] = match
  *                     placeholder_entity_map[f"{indic_case}{serial_no}"] = match
 */
-        __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 316, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
-        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 316, __pyx_L1_error)
+        __pyx_t_4 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 317, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 317, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_17[0] = __pyx_mstate_global->__pyx_kp_u__151;
-        __pyx_t_17[1] = __pyx_t_12;
-        __pyx_t_17[2] = __pyx_mstate_global->__pyx_kp_u__142;
-        __pyx_t_17[3] = __pyx_t_3;
-        __pyx_t_17[4] = __pyx_mstate_global->__pyx_kp_u__147;
-        __pyx_t_16 = __Pyx_PyUnicode_Join(__pyx_t_17, 5, 2 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_12) + 1 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_12));
-        if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 316, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_16);
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+        __pyx_t_15[0] = __pyx_mstate_global->__pyx_kp_u__151;
+        __pyx_t_15[1] = __pyx_t_4;
+        __pyx_t_15[2] = __pyx_mstate_global->__pyx_kp_u__142;
+        __pyx_t_15[3] = __pyx_t_3;
+        __pyx_t_15[4] = __pyx_mstate_global->__pyx_kp_u__147;
+        __pyx_t_6 = __Pyx_PyUnicode_Join(__pyx_t_15, 5, 2 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_4) + 1 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_4));
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 317, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_16, __pyx_v_match) < 0))) __PYX_ERR(0, 316, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
+        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_6, __pyx_v_match) < 0))) __PYX_ERR(0, 317, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-        /* "IndicTransToolkit/processor.pyx":317
+        /* "IndicTransToolkit/processor.pyx":318
  *                     placeholder_entity_map[f"[ {indic_case}{serial_no} ]"] = match
  *                     placeholder_entity_map[f"[ {indic_case} {serial_no} ]"] = match
  *                     placeholder_entity_map[f"{indic_case} {serial_no}"] = match             # <<<<<<<<<<<<<<
  *                     placeholder_entity_map[f"{indic_case}{serial_no}"] = match
  * 
 */
-        __pyx_t_16 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 317, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_16);
-        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 317, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 318, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 318, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_13[0] = __pyx_t_16;
-        __pyx_t_13[1] = __pyx_mstate_global->__pyx_kp_u__142;
-        __pyx_t_13[2] = __pyx_t_3;
-        __pyx_t_12 = __Pyx_PyUnicode_Join(__pyx_t_13, 3, __Pyx_PyUnicode_GET_LENGTH(__pyx_t_16) + 1 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_16));
-        if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 317, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
-        __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
+        __pyx_t_11[0] = __pyx_t_6;
+        __pyx_t_11[1] = __pyx_mstate_global->__pyx_kp_u__142;
+        __pyx_t_11[2] = __pyx_t_3;
+        __pyx_t_4 = __Pyx_PyUnicode_Join(__pyx_t_11, 3, __Pyx_PyUnicode_GET_LENGTH(__pyx_t_6) + 1 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_3), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_6));
+        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 318, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_12, __pyx_v_match) < 0))) __PYX_ERR(0, 317, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_4, __pyx_v_match) < 0))) __PYX_ERR(0, 318, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "IndicTransToolkit/processor.pyx":318
+        /* "IndicTransToolkit/processor.pyx":319
  *                     placeholder_entity_map[f"[ {indic_case} {serial_no} ]"] = match
  *                     placeholder_entity_map[f"{indic_case} {serial_no}"] = match
  *                     placeholder_entity_map[f"{indic_case}{serial_no}"] = match             # <<<<<<<<<<<<<<
  * 
  *                 # Replace the match with the base placeholder
 */
-        __pyx_t_12 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 318, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_12);
-        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 318, __pyx_L1_error)
+        __pyx_t_4 = __Pyx_PyObject_FormatSimple(__pyx_v_indic_case, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 319, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __pyx_t_3 = __Pyx_PyUnicode_From_int(__pyx_v_serial_no, 0, ' ', 'd'); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 319, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_16 = __Pyx_PyUnicode_ConcatInPlace(__pyx_t_12, __pyx_t_3); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 318, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_16);
-        __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+        __pyx_t_6 = __Pyx_PyUnicode_ConcatInPlace(__pyx_t_4, __pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 319, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_16, __pyx_v_match) < 0))) __PYX_ERR(0, 318, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
+        if (unlikely((PyDict_SetItem(__pyx_v_placeholder_entity_map, __pyx_t_6, __pyx_v_match) < 0))) __PYX_ERR(0, 319, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       }
 
-      /* "IndicTransToolkit/processor.pyx":321
+      /* "IndicTransToolkit/processor.pyx":322
  * 
  *                 # Replace the match with the base placeholder
  *                 text = text.replace(match, base_placeholder)             # <<<<<<<<<<<<<<
@@ -6456,14 +6462,14 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
 */
       if (unlikely(__pyx_v_text == Py_None)) {
         PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "replace");
-        __PYX_ERR(0, 321, __pyx_L1_error)
+        __PYX_ERR(0, 322, __pyx_L1_error)
       }
-      __pyx_t_16 = PyUnicode_Replace(__pyx_v_text, __pyx_v_match, __pyx_v_base_placeholder, -1L); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 321, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_16);
-      __Pyx_DECREF_SET(__pyx_v_text, ((PyObject*)__pyx_t_16));
-      __pyx_t_16 = 0;
+      __pyx_t_6 = PyUnicode_Replace(__pyx_v_text, __pyx_v_match, __pyx_v_base_placeholder, -1L); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 322, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_6);
+      __Pyx_DECREF_SET(__pyx_v_text, ((PyObject*)__pyx_t_6));
+      __pyx_t_6 = 0;
 
-      /* "IndicTransToolkit/processor.pyx":322
+      /* "IndicTransToolkit/processor.pyx":323
  *                 # Replace the match with the base placeholder
  *                 text = text.replace(match, base_placeholder)
  *                 serial_no += 1             # <<<<<<<<<<<<<<
@@ -6471,70 +6477,78 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
  *         # Clean up any remaining placeholder artifacts
 */
       __pyx_v_serial_no = (__pyx_v_serial_no + 1);
+
+      /* "IndicTransToolkit/processor.pyx":277
+ *             # dict.fromkeys keeps first-seen order, so placeholder numbering does not depend on PYTHONHASHSEED
+ *             matches = list(dict.fromkeys(pattern.findall(text)))
+ *             for match in matches:             # <<<<<<<<<<<<<<
+ *                 # Additional checks
+ *                 if pattern is self._URL_PATTERN:
+*/
       __pyx_L5_continue:;
     }
-    __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+    __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
     /* "IndicTransToolkit/processor.pyx":274
  *         cdef int i
  * 
  *         for pattern in patterns:             # <<<<<<<<<<<<<<
- *             matches = set(pattern.findall(text))
- *             for match in matches:
+ *             # dict.fromkeys keeps first-seen order, so placeholder numbering does not depend on PYTHONHASHSEED
+ *             matches = list(dict.fromkeys(pattern.findall(text)))
 */
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":325
+  /* "IndicTransToolkit/processor.pyx":326
  * 
  *         # Clean up any remaining placeholder artifacts
  *         text = re.sub(r"\s+", " ", text).replace(">/", ">").replace("]/", "]")             # <<<<<<<<<<<<<<
  *         self._placeholder_entity_maps.put(placeholder_entity_map)
  *         return text
 */
-  __pyx_t_4 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_16, __pyx_mstate_global->__pyx_n_u_re); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 325, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_16);
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_mstate_global->__pyx_n_u_sub); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 325, __pyx_L1_error)
+  __pyx_t_5 = NULL;
+  __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_re); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 326, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_6);
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_sub); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 326, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-  __pyx_t_5 = 1;
+  __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+  __pyx_t_7 = 1;
   #if CYTHON_UNPACK_METHODS
   if (unlikely(PyMethod_Check(__pyx_t_3))) {
-    __pyx_t_4 = PyMethod_GET_SELF(__pyx_t_3);
-    assert(__pyx_t_4);
+    __pyx_t_5 = PyMethod_GET_SELF(__pyx_t_3);
+    assert(__pyx_t_5);
     PyObject* __pyx__function = PyMethod_GET_FUNCTION(__pyx_t_3);
-    __Pyx_INCREF(__pyx_t_4);
+    __Pyx_INCREF(__pyx_t_5);
     __Pyx_INCREF(__pyx__function);
     __Pyx_DECREF_SET(__pyx_t_3, __pyx__function);
-    __pyx_t_5 = 0;
+    __pyx_t_7 = 0;
   }
   #endif
   {
-    PyObject *__pyx_callargs[4] = {__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_s_3, __pyx_mstate_global->__pyx_kp_u__142, __pyx_v_text};
-    __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+__pyx_t_5, (4-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-    __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
+    PyObject *__pyx_callargs[4] = {__pyx_t_5, __pyx_mstate_global->__pyx_kp_u_s_3, __pyx_mstate_global->__pyx_kp_u__142, __pyx_v_text};
+    __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+__pyx_t_7, (4-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+    __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 325, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 326, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 325, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 326, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[0], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 325, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[0], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 326, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 325, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 326, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[1], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 325, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[1], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 326, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 325, __pyx_L1_error)
+  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 326, __pyx_L1_error)
   __Pyx_DECREF_SET(__pyx_v_text, ((PyObject*)__pyx_t_1));
   __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":326
+  /* "IndicTransToolkit/processor.pyx":327
  *         # Clean up any remaining placeholder artifacts
  *         text = re.sub(r"\s+", " ", text).replace(">/", ">").replace("]/", "]")
  *         self._placeholder_entity_maps.put(placeholder_entity_map)             # <<<<<<<<<<<<<<
@@ -6543,17 +6557,17 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
 */
   __pyx_t_3 = __pyx_v_self->_placeholder_entity_maps;
   __Pyx_INCREF(__pyx_t_3);
-  __pyx_t_5 = 0;
+  __pyx_t_7 = 0;
   {
     PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_v_placeholder_entity_map};
-    __pyx_t_1 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_put, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+    __pyx_t_1 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_put, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 326, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 327, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":327
+  /* "IndicTransToolkit/processor.pyx":328
  *         text = re.sub(r"\s+", " ", text).replace(">/", ">").replace("]/", "]")
  *         self._placeholder_entity_maps.put(placeholder_entity_map)
  *         return text             # <<<<<<<<<<<<<<
@@ -6578,8 +6592,8 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
   __Pyx_XDECREF(__pyx_t_1);
   __Pyx_XDECREF(__pyx_t_3);
   __Pyx_XDECREF(__pyx_t_4);
-  __Pyx_XDECREF(__pyx_t_12);
-  __Pyx_XDECREF(__pyx_t_16);
+  __Pyx_XDECREF(__pyx_t_5);
+  __Pyx_XDECREF(__pyx_t_6);
   __Pyx_AddTraceback("IndicTransToolkit.processor.IndicProcessor._wrap_with_placeholders", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = 0;
   __pyx_L0:;
@@ -6596,7 +6610,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__wrap_w
   return __pyx_r;
 }
 
-/* "IndicTransToolkit/processor.pyx":330
+/* "IndicTransToolkit/processor.pyx":331
  * 
  *     # Internal Method: Normalize Text
  *     cdef str _normalize(self, str text) except *:             # <<<<<<<<<<<<<<
@@ -6614,19 +6628,19 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__normal
   __Pyx_RefNannySetupContext("_normalize", 0);
   __Pyx_INCREF(__pyx_v_text);
 
-  /* "IndicTransToolkit/processor.pyx":335
+  /* "IndicTransToolkit/processor.pyx":336
  *         """
  *         # Single-pass digit translation
  *         text = text.translate(self._digits_translation_table)             # <<<<<<<<<<<<<<
  * 
  *         if self.inference:
 */
-  __pyx_t_1 = __Pyx_CallUnboundCMethod1(&__pyx_mstate_global->__pyx_umethod_PyUnicode_Type__translate, __pyx_v_text, __pyx_v_self->_digits_translation_table); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 335, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_CallUnboundCMethod1(&__pyx_mstate_global->__pyx_umethod_PyUnicode_Type__translate, __pyx_v_text, __pyx_v_self->_digits_translation_table); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 336, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF_SET(__pyx_v_text, ((PyObject*)__pyx_t_1));
   __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":337
+  /* "IndicTransToolkit/processor.pyx":338
  *         text = text.translate(self._digits_translation_table)
  * 
  *         if self.inference:             # <<<<<<<<<<<<<<
@@ -6635,19 +6649,19 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__normal
 */
   if (__pyx_v_self->inference) {
 
-    /* "IndicTransToolkit/processor.pyx":338
+    /* "IndicTransToolkit/processor.pyx":339
  * 
  *         if self.inference:
  *             text = self._wrap_with_placeholders(text)             # <<<<<<<<<<<<<<
  *         return text
  * 
 */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_wrap_with_placeholders(__pyx_v_self, __pyx_v_text); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 338, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_wrap_with_placeholders(__pyx_v_self, __pyx_v_text); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 339, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF_SET(__pyx_v_text, ((PyObject*)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":337
+    /* "IndicTransToolkit/processor.pyx":338
  *         text = text.translate(self._digits_translation_table)
  * 
  *         if self.inference:             # <<<<<<<<<<<<<<
@@ -6656,7 +6670,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__normal
 */
   }
 
-  /* "IndicTransToolkit/processor.pyx":339
+  /* "IndicTransToolkit/processor.pyx":340
  *         if self.inference:
  *             text = self._wrap_with_placeholders(text)
  *         return text             # <<<<<<<<<<<<<<
@@ -6668,7 +6682,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__normal
   __pyx_r = __pyx_v_text;
   goto __pyx_L0;
 
-  /* "IndicTransToolkit/processor.pyx":330
+  /* "IndicTransToolkit/processor.pyx":331
  * 
  *     # Internal Method: Normalize Text
  *     cdef str _normalize(self, str text) except *:             # <<<<<<<<<<<<<<
@@ -6688,7 +6702,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__normal
   return __pyx_r;
 }
 
-/* "IndicTransToolkit/processor.pyx":342
+/* "IndicTransToolkit/processor.pyx":343
  * 
  *     # Internal Method: Indic Tokenize and Transliterate
  *     cdef str _do_indic_tokenize_and_transliterate(             # <<<<<<<<<<<<<<
@@ -6713,7 +6727,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("_do_indic_tokenize_and_transliterate", 0);
 
-  /* "IndicTransToolkit/processor.pyx":357
+  /* "IndicTransToolkit/processor.pyx":358
  *         cdef str xlated
  * 
  *         normed = normalizer.normalize(sentence.strip())             # <<<<<<<<<<<<<<
@@ -6722,7 +6736,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
 */
   __pyx_t_2 = __pyx_v_normalizer;
   __Pyx_INCREF(__pyx_t_2);
-  __pyx_t_3 = __Pyx_CallUnboundCMethod0(&__pyx_mstate_global->__pyx_umethod_PyUnicode_Type__strip, __pyx_v_sentence); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 357, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_CallUnboundCMethod0(&__pyx_mstate_global->__pyx_umethod_PyUnicode_Type__strip, __pyx_v_sentence); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 358, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_t_4 = 0;
   {
@@ -6730,14 +6744,14 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_normalize, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 357, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 358, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 357, __pyx_L1_error)
+  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 358, __pyx_L1_error)
   __pyx_v_normed = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":358
+  /* "IndicTransToolkit/processor.pyx":359
  * 
  *         normed = normalizer.normalize(sentence.strip())
  *         tokens = indic_tokenize.trivial_tokenize(normed, iso_lang)             # <<<<<<<<<<<<<<
@@ -6745,9 +6759,9 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
  *         xlated = joined
 */
   __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_indic_tokenize); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 358, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_indic_tokenize); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 359, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_trivial_tokenize); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 358, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_trivial_tokenize); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 359, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_t_4 = 1;
@@ -6767,26 +6781,26 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
     __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_5, __pyx_callargs+__pyx_t_4, (3-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 358, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 359, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  if (!(likely(PyList_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("list", __pyx_t_1))) __PYX_ERR(0, 358, __pyx_L1_error)
+  if (!(likely(PyList_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("list", __pyx_t_1))) __PYX_ERR(0, 359, __pyx_L1_error)
   __pyx_v_tokens = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":359
+  /* "IndicTransToolkit/processor.pyx":360
  *         normed = normalizer.normalize(sentence.strip())
  *         tokens = indic_tokenize.trivial_tokenize(normed, iso_lang)
  *         joined = " ".join(tokens)             # <<<<<<<<<<<<<<
  *         xlated = joined
  *         if transliterate:
 */
-  __pyx_t_1 = PyUnicode_Join(__pyx_mstate_global->__pyx_kp_u__142, __pyx_v_tokens); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 359, __pyx_L1_error)
+  __pyx_t_1 = PyUnicode_Join(__pyx_mstate_global->__pyx_kp_u__142, __pyx_v_tokens); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 360, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_joined = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":360
+  /* "IndicTransToolkit/processor.pyx":361
  *         tokens = indic_tokenize.trivial_tokenize(normed, iso_lang)
  *         joined = " ".join(tokens)
  *         xlated = joined             # <<<<<<<<<<<<<<
@@ -6796,7 +6810,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
   __Pyx_INCREF(__pyx_v_joined);
   __pyx_v_xlated = __pyx_v_joined;
 
-  /* "IndicTransToolkit/processor.pyx":361
+  /* "IndicTransToolkit/processor.pyx":362
  *         joined = " ".join(tokens)
  *         xlated = joined
  *         if transliterate:             # <<<<<<<<<<<<<<
@@ -6805,7 +6819,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
 */
   if (__pyx_v_transliterate) {
 
-    /* "IndicTransToolkit/processor.pyx":362
+    /* "IndicTransToolkit/processor.pyx":363
  *         xlated = joined
  *         if transliterate:
  *             xlated = self._xliterator.transliterate(joined, iso_lang, "hi")             # <<<<<<<<<<<<<<
@@ -6819,14 +6833,14 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
       PyObject *__pyx_callargs[4] = {__pyx_t_5, __pyx_v_joined, __pyx_v_iso_lang, __pyx_mstate_global->__pyx_n_u_hi};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_transliterate, __pyx_callargs+__pyx_t_4, (4-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 362, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 363, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
-    if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 362, __pyx_L1_error)
+    if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 363, __pyx_L1_error)
     __Pyx_DECREF_SET(__pyx_v_xlated, ((PyObject*)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":363
+    /* "IndicTransToolkit/processor.pyx":364
  *         if transliterate:
  *             xlated = self._xliterator.transliterate(joined, iso_lang, "hi")
  *             xlated = xlated.replace("  ", "")             # <<<<<<<<<<<<<<
@@ -6835,14 +6849,14 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
 */
     if (unlikely(__pyx_v_xlated == Py_None)) {
       PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "replace");
-      __PYX_ERR(0, 363, __pyx_L1_error)
+      __PYX_ERR(0, 364, __pyx_L1_error)
     }
-    __pyx_t_1 = PyUnicode_Replace(__pyx_v_xlated, __pyx_mstate_global->__pyx_kp_u__154, __pyx_mstate_global->__pyx_kp_u__155, -1L); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 363, __pyx_L1_error)
+    __pyx_t_1 = PyUnicode_Replace(__pyx_v_xlated, __pyx_mstate_global->__pyx_kp_u__154, __pyx_mstate_global->__pyx_kp_u__155, -1L); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 364, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF_SET(__pyx_v_xlated, ((PyObject*)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":361
+    /* "IndicTransToolkit/processor.pyx":362
  *         joined = " ".join(tokens)
  *         xlated = joined
  *         if transliterate:             # <<<<<<<<<<<<<<
@@ -6851,7 +6865,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
 */
   }
 
-  /* "IndicTransToolkit/processor.pyx":364
+  /* "IndicTransToolkit/processor.pyx":365
  *             xlated = self._xliterator.transliterate(joined, iso_lang, "hi")
  *             xlated = xlated.replace("  ", "")
  *         return xlated             # <<<<<<<<<<<<<<
@@ -6863,7 +6877,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
   __pyx_r = __pyx_v_xlated;
   goto __pyx_L0;
 
-  /* "IndicTransToolkit/processor.pyx":342
+  /* "IndicTransToolkit/processor.pyx":343
  * 
  *     # Internal Method: Indic Tokenize and Transliterate
  *     cdef str _do_indic_tokenize_and_transliterate(             # <<<<<<<<<<<<<<
@@ -6889,7 +6903,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__do_ind
   return __pyx_r;
 }
 
-/* "IndicTransToolkit/processor.pyx":367
+/* "IndicTransToolkit/processor.pyx":368
  * 
  *     # Internal Method: Preprocess a Single Sentence
  *     cdef str _preprocess(             # <<<<<<<<<<<<<<
@@ -6921,7 +6935,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
   __Pyx_RefNannySetupContext("_preprocess", 0);
   __Pyx_INCREF(__pyx_v_sent);
 
-  /* "IndicTransToolkit/processor.pyx":379
+  /* "IndicTransToolkit/processor.pyx":380
  *         tokenization, transliteration, and adding language tags if necessary.
  *         """
  *         cdef str iso_lang = self._flores_codes.get(src_lang, "hi")             # <<<<<<<<<<<<<<
@@ -6930,15 +6944,15 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
 */
   if (unlikely(__pyx_v_self->_flores_codes == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "get");
-    __PYX_ERR(0, 379, __pyx_L1_error)
+    __PYX_ERR(0, 380, __pyx_L1_error)
   }
-  __pyx_t_1 = __Pyx_PyDict_GetItemDefault(__pyx_v_self->_flores_codes, __pyx_v_src_lang, __pyx_mstate_global->__pyx_n_u_hi); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 379, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_GetItemDefault(__pyx_v_self->_flores_codes, __pyx_v_src_lang, __pyx_mstate_global->__pyx_n_u_hi); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 380, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 379, __pyx_L1_error)
+  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 380, __pyx_L1_error)
   __pyx_v_iso_lang = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":380
+  /* "IndicTransToolkit/processor.pyx":381
  *         """
  *         cdef str iso_lang = self._flores_codes.get(src_lang, "hi")
  *         cdef str script_part = src_lang.split("_")[1]             # <<<<<<<<<<<<<<
@@ -6947,18 +6961,18 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
 */
   if (unlikely(__pyx_v_src_lang == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "split");
-    __PYX_ERR(0, 380, __pyx_L1_error)
+    __PYX_ERR(0, 381, __pyx_L1_error)
   }
-  __pyx_t_1 = PyUnicode_Split(__pyx_v_src_lang, __Pyx_NoneAsNull(__pyx_mstate_global->__pyx_n_u__156), -1L); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 380, __pyx_L1_error)
+  __pyx_t_1 = PyUnicode_Split(__pyx_v_src_lang, __Pyx_NoneAsNull(__pyx_mstate_global->__pyx_n_u__156), -1L); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 381, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_t_2 = __Pyx_PyList_GET_ITEM(__pyx_t_1, 1);
   __Pyx_INCREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  if (!(likely(PyUnicode_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_2))) __PYX_ERR(0, 380, __pyx_L1_error)
+  if (!(likely(PyUnicode_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_2))) __PYX_ERR(0, 381, __pyx_L1_error)
   __pyx_v_script_part = ((PyObject*)__pyx_t_2);
   __pyx_t_2 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":381
+  /* "IndicTransToolkit/processor.pyx":382
  *         cdef str iso_lang = self._flores_codes.get(src_lang, "hi")
  *         cdef str script_part = src_lang.split("_")[1]
  *         cdef bint do_transliterate = True             # <<<<<<<<<<<<<<
@@ -6967,31 +6981,31 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
 */
   __pyx_v_do_transliterate = 1;
 
-  /* "IndicTransToolkit/processor.pyx":388
+  /* "IndicTransToolkit/processor.pyx":389
  * 
  *         # 1) Punctuation normalization
  *         sent = self._punc_norm(sent)             # <<<<<<<<<<<<<<
  * 
  *         # 2) Numerals & placeholders
 */
-  __pyx_t_2 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_punc_norm(__pyx_v_self, __pyx_v_sent); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 388, __pyx_L1_error)
+  __pyx_t_2 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_punc_norm(__pyx_v_self, __pyx_v_sent); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 389, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF_SET(__pyx_v_sent, ((PyObject*)__pyx_t_2));
   __pyx_t_2 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":391
+  /* "IndicTransToolkit/processor.pyx":392
  * 
  *         # 2) Numerals & placeholders
  *         sent = self._normalize(sent)             # <<<<<<<<<<<<<<
  * 
  *         if script_part in ["Arab", "Aran", "Olck", "Mtei", "Latn"]:
 */
-  __pyx_t_2 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_normalize(__pyx_v_self, __pyx_v_sent); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 391, __pyx_L1_error)
+  __pyx_t_2 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_normalize(__pyx_v_self, __pyx_v_sent); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 392, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF_SET(__pyx_v_sent, ((PyObject*)__pyx_t_2));
   __pyx_t_2 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":393
+  /* "IndicTransToolkit/processor.pyx":394
  *         sent = self._normalize(sent)
  * 
  *         if script_part in ["Arab", "Aran", "Olck", "Mtei", "Latn"]:             # <<<<<<<<<<<<<<
@@ -7000,38 +7014,38 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
 */
   __Pyx_INCREF(__pyx_v_script_part);
   __pyx_t_3 = __pyx_v_script_part;
-  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_Arab, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 393, __pyx_L1_error)
+  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_Arab, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 394, __pyx_L1_error)
   if (!__pyx_t_5) {
   } else {
     __pyx_t_4 = __pyx_t_5;
     goto __pyx_L4_bool_binop_done;
   }
-  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_Aran, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 393, __pyx_L1_error)
+  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_Aran, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 394, __pyx_L1_error)
   if (!__pyx_t_5) {
   } else {
     __pyx_t_4 = __pyx_t_5;
     goto __pyx_L4_bool_binop_done;
   }
-  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_Olck, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 393, __pyx_L1_error)
+  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_Olck, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 394, __pyx_L1_error)
   if (!__pyx_t_5) {
   } else {
     __pyx_t_4 = __pyx_t_5;
     goto __pyx_L4_bool_binop_done;
   }
-  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_Mtei, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 393, __pyx_L1_error)
+  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_Mtei, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 394, __pyx_L1_error)
   if (!__pyx_t_5) {
   } else {
     __pyx_t_4 = __pyx_t_5;
     goto __pyx_L4_bool_binop_done;
   }
-  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_Latn, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 393, __pyx_L1_error)
+  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_Latn, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 394, __pyx_L1_error)
   __pyx_t_4 = __pyx_t_5;
   __pyx_L4_bool_binop_done:;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __pyx_t_5 = __pyx_t_4;
   if (__pyx_t_5) {
 
-    /* "IndicTransToolkit/processor.pyx":394
+    /* "IndicTransToolkit/processor.pyx":395
  * 
  *         if script_part in ["Arab", "Aran", "Olck", "Mtei", "Latn"]:
  *             do_transliterate = False             # <<<<<<<<<<<<<<
@@ -7040,7 +7054,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
 */
     __pyx_v_do_transliterate = 0;
 
-    /* "IndicTransToolkit/processor.pyx":393
+    /* "IndicTransToolkit/processor.pyx":394
  *         sent = self._normalize(sent)
  * 
  *         if script_part in ["Arab", "Aran", "Olck", "Mtei", "Latn"]:             # <<<<<<<<<<<<<<
@@ -7049,29 +7063,29 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
 */
   }
 
-  /* "IndicTransToolkit/processor.pyx":396
+  /* "IndicTransToolkit/processor.pyx":397
  *             do_transliterate = False
  * 
  *         if iso_lang == "en":             # <<<<<<<<<<<<<<
  *             # English path
  *             e_strip = sent.strip()
 */
-  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_v_iso_lang, __pyx_mstate_global->__pyx_n_u_en, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 396, __pyx_L1_error)
+  __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_v_iso_lang, __pyx_mstate_global->__pyx_n_u_en, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 397, __pyx_L1_error)
   if (__pyx_t_5) {
 
-    /* "IndicTransToolkit/processor.pyx":398
+    /* "IndicTransToolkit/processor.pyx":399
  *         if iso_lang == "en":
  *             # English path
  *             e_strip = sent.strip()             # <<<<<<<<<<<<<<
  *             e_norm = self._en_normalizer.normalize(e_strip)
  *             e_tokens = self._en_tok.tokenize(e_norm, escape=False)
 */
-    __pyx_t_2 = __Pyx_CallUnboundCMethod0(&__pyx_mstate_global->__pyx_umethod_PyUnicode_Type__strip, __pyx_v_sent); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 398, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_CallUnboundCMethod0(&__pyx_mstate_global->__pyx_umethod_PyUnicode_Type__strip, __pyx_v_sent); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 399, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_v_e_strip = ((PyObject*)__pyx_t_2);
     __pyx_t_2 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":399
+    /* "IndicTransToolkit/processor.pyx":400
  *             # English path
  *             e_strip = sent.strip()
  *             e_norm = self._en_normalizer.normalize(e_strip)             # <<<<<<<<<<<<<<
@@ -7085,14 +7099,14 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
       PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_e_strip};
       __pyx_t_2 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_normalize, __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 399, __pyx_L1_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 400, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
     }
-    if (!(likely(PyUnicode_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_2))) __PYX_ERR(0, 399, __pyx_L1_error)
+    if (!(likely(PyUnicode_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_2))) __PYX_ERR(0, 400, __pyx_L1_error)
     __pyx_v_e_norm = ((PyObject*)__pyx_t_2);
     __pyx_t_2 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":400
+    /* "IndicTransToolkit/processor.pyx":401
  *             e_strip = sent.strip()
  *             e_norm = self._en_normalizer.normalize(e_strip)
  *             e_tokens = self._en_tok.tokenize(e_norm, escape=False)             # <<<<<<<<<<<<<<
@@ -7104,32 +7118,32 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
     __pyx_t_6 = 0;
     {
       PyObject *__pyx_callargs[2 + ((CYTHON_VECTORCALL) ? 1 : 0)] = {__pyx_t_1, __pyx_v_e_norm};
-      __pyx_t_7 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 400, __pyx_L1_error)
+      __pyx_t_7 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 401, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_escape, Py_False, __pyx_t_7, __pyx_callargs+2, 0) < 0) __PYX_ERR(0, 400, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_escape, Py_False, __pyx_t_7, __pyx_callargs+2, 0) < 0) __PYX_ERR(0, 401, __pyx_L1_error)
       __pyx_t_2 = __Pyx_Object_VectorcallMethod_CallFromBuilder(__pyx_mstate_global->__pyx_n_u_tokenize, __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_7);
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 400, __pyx_L1_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 401, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
     }
-    if (!(likely(PyList_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("list", __pyx_t_2))) __PYX_ERR(0, 400, __pyx_L1_error)
+    if (!(likely(PyList_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("list", __pyx_t_2))) __PYX_ERR(0, 401, __pyx_L1_error)
     __pyx_v_e_tokens = ((PyObject*)__pyx_t_2);
     __pyx_t_2 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":401
+    /* "IndicTransToolkit/processor.pyx":402
  *             e_norm = self._en_normalizer.normalize(e_strip)
  *             e_tokens = self._en_tok.tokenize(e_norm, escape=False)
  *             processed_sent = " ".join(e_tokens)             # <<<<<<<<<<<<<<
  *         else:
  *             # Indic path
 */
-    __pyx_t_2 = PyUnicode_Join(__pyx_mstate_global->__pyx_kp_u__142, __pyx_v_e_tokens); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 401, __pyx_L1_error)
+    __pyx_t_2 = PyUnicode_Join(__pyx_mstate_global->__pyx_kp_u__142, __pyx_v_e_tokens); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 402, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_v_processed_sent = ((PyObject*)__pyx_t_2);
     __pyx_t_2 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":396
+    /* "IndicTransToolkit/processor.pyx":397
  *             do_transliterate = False
  * 
  *         if iso_lang == "en":             # <<<<<<<<<<<<<<
@@ -7139,7 +7153,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
     goto __pyx_L9;
   }
 
-  /* "IndicTransToolkit/processor.pyx":404
+  /* "IndicTransToolkit/processor.pyx":405
  *         else:
  *             # Indic path
  *             processed_sent = self._do_indic_tokenize_and_transliterate(sent, normalizer, iso_lang, do_transliterate)             # <<<<<<<<<<<<<<
@@ -7147,26 +7161,26 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
  *         processed_sent = processed_sent.strip()
 */
   /*else*/ {
-    __pyx_t_2 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_do_indic_tokenize_and_transliterate(__pyx_v_self, __pyx_v_sent, __pyx_v_normalizer, __pyx_v_iso_lang, __pyx_v_do_transliterate); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 404, __pyx_L1_error)
+    __pyx_t_2 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_do_indic_tokenize_and_transliterate(__pyx_v_self, __pyx_v_sent, __pyx_v_normalizer, __pyx_v_iso_lang, __pyx_v_do_transliterate); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 405, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_v_processed_sent = ((PyObject*)__pyx_t_2);
     __pyx_t_2 = 0;
   }
   __pyx_L9:;
 
-  /* "IndicTransToolkit/processor.pyx":406
+  /* "IndicTransToolkit/processor.pyx":407
  *             processed_sent = self._do_indic_tokenize_and_transliterate(sent, normalizer, iso_lang, do_transliterate)
  * 
  *         processed_sent = processed_sent.strip()             # <<<<<<<<<<<<<<
  *         if not is_target:
  *             return f"{src_lang} {tgt_lang} {processed_sent}"
 */
-  __pyx_t_2 = __Pyx_CallUnboundCMethod0(&__pyx_mstate_global->__pyx_umethod_PyUnicode_Type__strip, __pyx_v_processed_sent); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 406, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CallUnboundCMethod0(&__pyx_mstate_global->__pyx_umethod_PyUnicode_Type__strip, __pyx_v_processed_sent); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 407, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF_SET(__pyx_v_processed_sent, ((PyObject*)__pyx_t_2));
   __pyx_t_2 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":407
+  /* "IndicTransToolkit/processor.pyx":408
  * 
  *         processed_sent = processed_sent.strip()
  *         if not is_target:             # <<<<<<<<<<<<<<
@@ -7176,7 +7190,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
   __pyx_t_5 = (!__pyx_v_is_target);
   if (__pyx_t_5) {
 
-    /* "IndicTransToolkit/processor.pyx":408
+    /* "IndicTransToolkit/processor.pyx":409
  *         processed_sent = processed_sent.strip()
  *         if not is_target:
  *             return f"{src_lang} {tgt_lang} {processed_sent}"             # <<<<<<<<<<<<<<
@@ -7184,9 +7198,9 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
  *             return processed_sent
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_2 = __Pyx_PyUnicode_Unicode(__pyx_v_src_lang); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 408, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyUnicode_Unicode(__pyx_v_src_lang); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 409, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_7 = __Pyx_PyUnicode_Unicode(__pyx_v_tgt_lang); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 408, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyUnicode_Unicode(__pyx_v_tgt_lang); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 409, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
     __pyx_t_8[0] = __pyx_t_2;
     __pyx_t_8[1] = __pyx_mstate_global->__pyx_kp_u__142;
@@ -7194,7 +7208,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
     __pyx_t_8[3] = __pyx_mstate_global->__pyx_kp_u__142;
     __pyx_t_8[4] = __pyx_v_processed_sent;
     __pyx_t_1 = __Pyx_PyUnicode_Join(__pyx_t_8, 5, __Pyx_PyUnicode_GET_LENGTH(__pyx_t_2) + 1 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_7) + __Pyx_PyUnicode_GET_LENGTH(__pyx_v_processed_sent), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_2) | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_7) | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_v_processed_sent));
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 408, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 409, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
@@ -7202,7 +7216,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
     __pyx_t_1 = 0;
     goto __pyx_L0;
 
-    /* "IndicTransToolkit/processor.pyx":407
+    /* "IndicTransToolkit/processor.pyx":408
  * 
  *         processed_sent = processed_sent.strip()
  *         if not is_target:             # <<<<<<<<<<<<<<
@@ -7211,7 +7225,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
 */
   }
 
-  /* "IndicTransToolkit/processor.pyx":410
+  /* "IndicTransToolkit/processor.pyx":411
  *             return f"{src_lang} {tgt_lang} {processed_sent}"
  *         else:
  *             return processed_sent             # <<<<<<<<<<<<<<
@@ -7225,7 +7239,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
     goto __pyx_L0;
   }
 
-  /* "IndicTransToolkit/processor.pyx":367
+  /* "IndicTransToolkit/processor.pyx":368
  * 
  *     # Internal Method: Preprocess a Single Sentence
  *     cdef str _preprocess(             # <<<<<<<<<<<<<<
@@ -7254,7 +7268,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__prepro
   return __pyx_r;
 }
 
-/* "IndicTransToolkit/processor.pyx":413
+/* "IndicTransToolkit/processor.pyx":414
  * 
  *     # Internal Method: Postprocess a Single Sentence
  *     cdef str _postprocess(self, object sent, str lang, dict placeholder_entity_map=None) except *:             # <<<<<<<<<<<<<<
@@ -7296,7 +7310,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
   __Pyx_INCREF(__pyx_v_sent);
   __Pyx_INCREF(__pyx_v_placeholder_entity_map);
 
-  /* "IndicTransToolkit/processor.pyx":429
+  /* "IndicTransToolkit/processor.pyx":430
  * 
  *         # Unwrap if sent is a tuple or list
  *         if isinstance(sent, (tuple, list)):             # <<<<<<<<<<<<<<
@@ -7314,19 +7328,19 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
   __pyx_L4_bool_binop_done:;
   if (__pyx_t_1) {
 
-    /* "IndicTransToolkit/processor.pyx":430
+    /* "IndicTransToolkit/processor.pyx":431
  *         # Unwrap if sent is a tuple or list
  *         if isinstance(sent, (tuple, list)):
  *             sent = sent[0]             # <<<<<<<<<<<<<<
  * 
  *         # Use provided map or get from queue
 */
-    __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_sent, 0, long, 1, __Pyx_PyLong_From_long, 0, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 430, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_sent, 0, long, 1, __Pyx_PyLong_From_long, 0, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 431, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF_SET(__pyx_v_sent, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":429
+    /* "IndicTransToolkit/processor.pyx":430
  * 
  *         # Unwrap if sent is a tuple or list
  *         if isinstance(sent, (tuple, list)):             # <<<<<<<<<<<<<<
@@ -7335,7 +7349,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
 */
   }
 
-  /* "IndicTransToolkit/processor.pyx":433
+  /* "IndicTransToolkit/processor.pyx":434
  * 
  *         # Use provided map or get from queue
  *         if placeholder_entity_map is None:             # <<<<<<<<<<<<<<
@@ -7345,7 +7359,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
   __pyx_t_1 = (__pyx_v_placeholder_entity_map == ((PyObject*)Py_None));
   if (__pyx_t_1) {
 
-    /* "IndicTransToolkit/processor.pyx":434
+    /* "IndicTransToolkit/processor.pyx":435
  *         # Use provided map or get from queue
  *         if placeholder_entity_map is None:
  *             placeholder_entity_map = self._placeholder_entity_maps.get()             # <<<<<<<<<<<<<<
@@ -7359,14 +7373,14 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
       PyObject *__pyx_callargs[2] = {__pyx_t_4, NULL};
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 434, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 435, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
-    if (!(likely(PyDict_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("dict", __pyx_t_3))) __PYX_ERR(0, 434, __pyx_L1_error)
+    if (!(likely(PyDict_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("dict", __pyx_t_3))) __PYX_ERR(0, 435, __pyx_L1_error)
     __Pyx_DECREF_SET(__pyx_v_placeholder_entity_map, ((PyObject*)__pyx_t_3));
     __pyx_t_3 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":433
+    /* "IndicTransToolkit/processor.pyx":434
  * 
  *         # Use provided map or get from queue
  *         if placeholder_entity_map is None:             # <<<<<<<<<<<<<<
@@ -7375,7 +7389,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
 */
   }
 
-  /* "IndicTransToolkit/processor.pyx":436
+  /* "IndicTransToolkit/processor.pyx":437
  *             placeholder_entity_map = self._placeholder_entity_maps.get()
  * 
  *         lang_code, script_code = lang.split("_", 1)             # <<<<<<<<<<<<<<
@@ -7384,9 +7398,9 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
 */
   if (unlikely(__pyx_v_lang == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "split");
-    __PYX_ERR(0, 436, __pyx_L1_error)
+    __PYX_ERR(0, 437, __pyx_L1_error)
   }
-  __pyx_t_3 = PyUnicode_Split(__pyx_v_lang, __Pyx_NoneAsNull(__pyx_mstate_global->__pyx_n_u__156), 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 436, __pyx_L1_error)
+  __pyx_t_3 = PyUnicode_Split(__pyx_v_lang, __Pyx_NoneAsNull(__pyx_mstate_global->__pyx_n_u__156), 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 437, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   if (1) {
     PyObject* sequence = __pyx_t_3;
@@ -7394,31 +7408,31 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
     if (unlikely(size != 2)) {
       if (size > 2) __Pyx_RaiseTooManyValuesError(2);
       else if (size >= 0) __Pyx_RaiseNeedMoreValuesError(size);
-      __PYX_ERR(0, 436, __pyx_L1_error)
+      __PYX_ERR(0, 437, __pyx_L1_error)
     }
     #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
     __pyx_t_4 = __Pyx_PyList_GetItemRef(sequence, 0);
-    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 436, __pyx_L1_error)
+    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 437, __pyx_L1_error)
     __Pyx_XGOTREF(__pyx_t_4);
     __pyx_t_6 = __Pyx_PyList_GetItemRef(sequence, 1);
-    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 436, __pyx_L1_error)
+    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 437, __pyx_L1_error)
     __Pyx_XGOTREF(__pyx_t_6);
     #else
-    __pyx_t_4 = __Pyx_PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 436, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 437, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    __pyx_t_6 = __Pyx_PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 436, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 437, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     #endif
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   }
-  if (!(likely(PyUnicode_CheckExact(__pyx_t_4))||((__pyx_t_4) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_4))) __PYX_ERR(0, 436, __pyx_L1_error)
-  if (!(likely(PyUnicode_CheckExact(__pyx_t_6))||((__pyx_t_6) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_6))) __PYX_ERR(0, 436, __pyx_L1_error)
+  if (!(likely(PyUnicode_CheckExact(__pyx_t_4))||((__pyx_t_4) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_4))) __PYX_ERR(0, 437, __pyx_L1_error)
+  if (!(likely(PyUnicode_CheckExact(__pyx_t_6))||((__pyx_t_6) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_6))) __PYX_ERR(0, 437, __pyx_L1_error)
   __pyx_v_lang_code = ((PyObject*)__pyx_t_4);
   __pyx_t_4 = 0;
   __pyx_v_script_code = ((PyObject*)__pyx_t_6);
   __pyx_t_6 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":437
+  /* "IndicTransToolkit/processor.pyx":438
  * 
  *         lang_code, script_code = lang.split("_", 1)
  *         iso_lang = self._flores_codes.get(lang, "hi")             # <<<<<<<<<<<<<<
@@ -7427,15 +7441,15 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
 */
   if (unlikely(__pyx_v_self->_flores_codes == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "get");
-    __PYX_ERR(0, 437, __pyx_L1_error)
+    __PYX_ERR(0, 438, __pyx_L1_error)
   }
-  __pyx_t_3 = __Pyx_PyDict_GetItemDefault(__pyx_v_self->_flores_codes, __pyx_v_lang, __pyx_mstate_global->__pyx_n_u_hi); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 437, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyDict_GetItemDefault(__pyx_v_self->_flores_codes, __pyx_v_lang, __pyx_mstate_global->__pyx_n_u_hi); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 438, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  if (!(likely(PyUnicode_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_3))) __PYX_ERR(0, 437, __pyx_L1_error)
+  if (!(likely(PyUnicode_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_3))) __PYX_ERR(0, 438, __pyx_L1_error)
   __pyx_v_iso_lang = ((PyObject*)__pyx_t_3);
   __pyx_t_3 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":440
+  /* "IndicTransToolkit/processor.pyx":441
  * 
  *         # Fix for Perso-Arabic scripts
  *         if script_code in ["Arab", "Aran"]:             # <<<<<<<<<<<<<<
@@ -7444,77 +7458,77 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
 */
   __Pyx_INCREF(__pyx_v_script_code);
   __pyx_t_7 = __pyx_v_script_code;
-  __pyx_t_2 = (__Pyx_PyUnicode_Equals(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_Arab, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 440, __pyx_L1_error)
+  __pyx_t_2 = (__Pyx_PyUnicode_Equals(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_Arab, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 441, __pyx_L1_error)
   if (!__pyx_t_2) {
   } else {
     __pyx_t_1 = __pyx_t_2;
     goto __pyx_L8_bool_binop_done;
   }
-  __pyx_t_2 = (__Pyx_PyUnicode_Equals(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_Aran, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 440, __pyx_L1_error)
+  __pyx_t_2 = (__Pyx_PyUnicode_Equals(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_Aran, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 441, __pyx_L1_error)
   __pyx_t_1 = __pyx_t_2;
   __pyx_L8_bool_binop_done:;
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   __pyx_t_2 = __pyx_t_1;
   if (__pyx_t_2) {
 
-    /* "IndicTransToolkit/processor.pyx":442
+    /* "IndicTransToolkit/processor.pyx":443
  *         if script_code in ["Arab", "Aran"]:
  *             sent = (
  *                 sent.replace(" ", "")             # <<<<<<<<<<<<<<
  *                     .replace(" ", "")
  *                     .replace(" ", "")
 */
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_sent, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 442, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_sent, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 443, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[2], NULL); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 442, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[2], NULL); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 443, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":443
+    /* "IndicTransToolkit/processor.pyx":444
  *             sent = (
  *                 sent.replace(" ", "")
  *                     .replace(" ", "")             # <<<<<<<<<<<<<<
  *                     .replace(" ", "")
  *                     .replace("", "")
 */
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 443, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 444, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[3], NULL); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 443, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[3], NULL); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 444, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":444
+    /* "IndicTransToolkit/processor.pyx":445
  *                 sent.replace(" ", "")
  *                     .replace(" ", "")
  *                     .replace(" ", "")             # <<<<<<<<<<<<<<
  *                     .replace("", "")
  *             )
 */
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 444, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 445, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[4], NULL); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 444, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[4], NULL); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 445, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":445
+    /* "IndicTransToolkit/processor.pyx":446
  *                     .replace(" ", "")
  *                     .replace(" ", "")
  *                     .replace("", "")             # <<<<<<<<<<<<<<
  *             )
  * 
 */
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 445, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 446, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[5], NULL); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 445, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[5], NULL); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 446, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF_SET(__pyx_v_sent, __pyx_t_6);
     __pyx_t_6 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":440
+    /* "IndicTransToolkit/processor.pyx":441
  * 
  *         # Fix for Perso-Arabic scripts
  *         if script_code in ["Arab", "Aran"]:             # <<<<<<<<<<<<<<
@@ -7523,32 +7537,32 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
 */
   }
 
-  /* "IndicTransToolkit/processor.pyx":449
+  /* "IndicTransToolkit/processor.pyx":450
  * 
  *         # Oriya fix
  *         if lang_code == "ory":             # <<<<<<<<<<<<<<
  *             sent = sent.replace("", "")
  * 
 */
-  __pyx_t_2 = (__Pyx_PyUnicode_Equals(__pyx_v_lang_code, __pyx_mstate_global->__pyx_n_u_ory, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 449, __pyx_L1_error)
+  __pyx_t_2 = (__Pyx_PyUnicode_Equals(__pyx_v_lang_code, __pyx_mstate_global->__pyx_n_u_ory, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 450, __pyx_L1_error)
   if (__pyx_t_2) {
 
-    /* "IndicTransToolkit/processor.pyx":450
+    /* "IndicTransToolkit/processor.pyx":451
  *         # Oriya fix
  *         if lang_code == "ory":
  *             sent = sent.replace("", "")             # <<<<<<<<<<<<<<
  * 
  *         # Restore placeholders
 */
-    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_sent, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 450, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_sent, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 451, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
-    __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_6, __pyx_mstate_global->__pyx_tuple[6], NULL); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 450, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_6, __pyx_mstate_global->__pyx_tuple[6], NULL); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 451, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     __Pyx_DECREF_SET(__pyx_v_sent, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":449
+    /* "IndicTransToolkit/processor.pyx":450
  * 
  *         # Oriya fix
  *         if lang_code == "ory":             # <<<<<<<<<<<<<<
@@ -7557,7 +7571,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
 */
   }
 
-  /* "IndicTransToolkit/processor.pyx":453
+  /* "IndicTransToolkit/processor.pyx":454
  * 
  *         # Restore placeholders
  *         for k, v in placeholder_entity_map.items():             # <<<<<<<<<<<<<<
@@ -7567,9 +7581,9 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
   __pyx_t_8 = 0;
   if (unlikely(__pyx_v_placeholder_entity_map == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "items");
-    __PYX_ERR(0, 453, __pyx_L1_error)
+    __PYX_ERR(0, 454, __pyx_L1_error)
   }
-  __pyx_t_6 = __Pyx_dict_iterator(__pyx_v_placeholder_entity_map, 1, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_9), (&__pyx_t_10)); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 453, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_dict_iterator(__pyx_v_placeholder_entity_map, 1, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_9), (&__pyx_t_10)); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 454, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_XDECREF(__pyx_t_3);
   __pyx_t_3 = __pyx_t_6;
@@ -7577,17 +7591,17 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
   while (1) {
     __pyx_t_11 = __Pyx_dict_iter_next(__pyx_t_3, __pyx_t_9, &__pyx_t_8, &__pyx_t_6, &__pyx_t_4, NULL, __pyx_t_10);
     if (unlikely(__pyx_t_11 == 0)) break;
-    if (unlikely(__pyx_t_11 == -1)) __PYX_ERR(0, 453, __pyx_L1_error)
+    if (unlikely(__pyx_t_11 == -1)) __PYX_ERR(0, 454, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_GOTREF(__pyx_t_4);
-    if (!(likely(PyUnicode_CheckExact(__pyx_t_6))||((__pyx_t_6) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_6))) __PYX_ERR(0, 453, __pyx_L1_error)
-    if (!(likely(PyUnicode_CheckExact(__pyx_t_4))||((__pyx_t_4) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_4))) __PYX_ERR(0, 453, __pyx_L1_error)
+    if (!(likely(PyUnicode_CheckExact(__pyx_t_6))||((__pyx_t_6) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_6))) __PYX_ERR(0, 454, __pyx_L1_error)
+    if (!(likely(PyUnicode_CheckExact(__pyx_t_4))||((__pyx_t_4) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_4))) __PYX_ERR(0, 454, __pyx_L1_error)
     __Pyx_XDECREF_SET(__pyx_v_k, ((PyObject*)__pyx_t_6));
     __pyx_t_6 = 0;
     __Pyx_XDECREF_SET(__pyx_v_v, ((PyObject*)__pyx_t_4));
     __pyx_t_4 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":454
+    /* "IndicTransToolkit/processor.pyx":455
  *         # Restore placeholders
  *         for k, v in placeholder_entity_map.items():
  *             sent = sent.replace(k, v)             # <<<<<<<<<<<<<<
@@ -7601,7 +7615,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
       PyObject *__pyx_callargs[3] = {__pyx_t_6, __pyx_v_k, __pyx_v_v};
       __pyx_t_4 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_replace, __pyx_callargs+__pyx_t_5, (3-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 454, __pyx_L1_error)
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 455, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
     }
     __Pyx_DECREF_SET(__pyx_v_sent, __pyx_t_4);
@@ -7609,17 +7623,17 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
   }
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":457
+  /* "IndicTransToolkit/processor.pyx":458
  * 
  *         # Detokenize
  *         if lang == "eng_Latn":             # <<<<<<<<<<<<<<
  *             return self._en_detok.detokenize(sent.split(" "))
  *         else:
 */
-  __pyx_t_2 = (__Pyx_PyUnicode_Equals(__pyx_v_lang, __pyx_mstate_global->__pyx_n_u_eng_Latn, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 457, __pyx_L1_error)
+  __pyx_t_2 = (__Pyx_PyUnicode_Equals(__pyx_v_lang, __pyx_mstate_global->__pyx_n_u_eng_Latn, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 458, __pyx_L1_error)
   if (__pyx_t_2) {
 
-    /* "IndicTransToolkit/processor.pyx":458
+    /* "IndicTransToolkit/processor.pyx":459
  *         # Detokenize
  *         if lang == "eng_Latn":
  *             return self._en_detok.detokenize(sent.split(" "))             # <<<<<<<<<<<<<<
@@ -7636,7 +7650,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
       PyObject *__pyx_callargs[2] = {__pyx_t_12, __pyx_mstate_global->__pyx_kp_u__142};
       __pyx_t_6 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_split, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 458, __pyx_L1_error)
+      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 459, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
     }
     __pyx_t_5 = 0;
@@ -7645,15 +7659,15 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_detokenize, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 458, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 459, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
-    if (!(likely(PyUnicode_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_3))) __PYX_ERR(0, 458, __pyx_L1_error)
+    if (!(likely(PyUnicode_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_3))) __PYX_ERR(0, 459, __pyx_L1_error)
     __pyx_r = ((PyObject*)__pyx_t_3);
     __pyx_t_3 = 0;
     goto __pyx_L0;
 
-    /* "IndicTransToolkit/processor.pyx":457
+    /* "IndicTransToolkit/processor.pyx":458
  * 
  *         # Detokenize
  *         if lang == "eng_Latn":             # <<<<<<<<<<<<<<
@@ -7662,7 +7676,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
 */
   }
 
-  /* "IndicTransToolkit/processor.pyx":460
+  /* "IndicTransToolkit/processor.pyx":461
  *             return self._en_detok.detokenize(sent.split(" "))
  *         else:
  *             xlated = self._xliterator.transliterate(sent, "hi", iso_lang)             # <<<<<<<<<<<<<<
@@ -7677,14 +7691,14 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
       PyObject *__pyx_callargs[4] = {__pyx_t_6, __pyx_v_sent, __pyx_mstate_global->__pyx_n_u_hi, __pyx_v_iso_lang};
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_transliterate, __pyx_callargs+__pyx_t_5, (4-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 460, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 461, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
-    if (!(likely(PyUnicode_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_3))) __PYX_ERR(0, 460, __pyx_L1_error)
+    if (!(likely(PyUnicode_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_3))) __PYX_ERR(0, 461, __pyx_L1_error)
     __pyx_v_xlated = ((PyObject*)__pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":461
+    /* "IndicTransToolkit/processor.pyx":462
  *         else:
  *             xlated = self._xliterator.transliterate(sent, "hi", iso_lang)
  *             return indic_detokenize.trivial_detokenize(xlated, iso_lang)             # <<<<<<<<<<<<<<
@@ -7693,9 +7707,9 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
 */
     __Pyx_XDECREF(__pyx_r);
     __pyx_t_6 = NULL;
-    __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_indic_detokenize); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 461, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_indic_detokenize); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 462, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_trivial_detokenize); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 461, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_trivial_detokenize); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 462, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_12);
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     __pyx_t_5 = 1;
@@ -7715,16 +7729,16 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
       __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_12, __pyx_callargs+__pyx_t_5, (3-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 461, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 462, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
-    if (!(likely(PyUnicode_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_3))) __PYX_ERR(0, 461, __pyx_L1_error)
+    if (!(likely(PyUnicode_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_3))) __PYX_ERR(0, 462, __pyx_L1_error)
     __pyx_r = ((PyObject*)__pyx_t_3);
     __pyx_t_3 = 0;
     goto __pyx_L0;
   }
 
-  /* "IndicTransToolkit/processor.pyx":413
+  /* "IndicTransToolkit/processor.pyx":414
  * 
  *     # Internal Method: Postprocess a Single Sentence
  *     cdef str _postprocess(self, object sent, str lang, dict placeholder_entity_map=None) except *:             # <<<<<<<<<<<<<<
@@ -7755,7 +7769,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor__postpr
   return __pyx_r;
 }
 
-/* "IndicTransToolkit/processor.pyx":464
+/* "IndicTransToolkit/processor.pyx":465
  * 
  *     # Exposed Method: Preprocess a Batch of Sentences
  *     cpdef list preprocess_batch(             # <<<<<<<<<<<<<<
@@ -7772,7 +7786,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
 ); /*proto*/
 static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preprocess_batch(struct __pyx_obj_17IndicTransToolkit_9processor_IndicProcessor *__pyx_v_self, PyObject *__pyx_v_batch, PyObject *__pyx_v_src_lang, int __pyx_skip_dispatch, struct __pyx_opt_args_17IndicTransToolkit_9processor_14IndicProcessor_preprocess_batch *__pyx_optional_args) {
 
-  /* "IndicTransToolkit/processor.pyx":468
+  /* "IndicTransToolkit/processor.pyx":469
  *         List[str] batch,
  *         str src_lang,
  *         str tgt_lang=None,             # <<<<<<<<<<<<<<
@@ -7781,7 +7795,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
 */
   PyObject *__pyx_v_tgt_lang = ((PyObject*)Py_None);
 
-  /* "IndicTransToolkit/processor.pyx":469
+  /* "IndicTransToolkit/processor.pyx":470
  *         str src_lang,
  *         str tgt_lang=None,
  *         bint is_target=False,             # <<<<<<<<<<<<<<
@@ -7790,7 +7804,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
 */
   int __pyx_v_is_target = ((int)0);
 
-  /* "IndicTransToolkit/processor.pyx":470
+  /* "IndicTransToolkit/processor.pyx":471
  *         str tgt_lang=None,
  *         bint is_target=False,
  *         bint visualize=False             # <<<<<<<<<<<<<<
@@ -7831,7 +7845,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
     }
   }
 
-  /* "IndicTransToolkit/processor.pyx":464
+  /* "IndicTransToolkit/processor.pyx":465
  * 
  *     # Exposed Method: Preprocess a Batch of Sentences
  *     cpdef list preprocess_batch(             # <<<<<<<<<<<<<<
@@ -7854,16 +7868,16 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
     if (unlikely(!__Pyx_object_dict_version_matches(((PyObject *)__pyx_v_self), __pyx_tp_dict_version, __pyx_obj_dict_version))) {
       PY_UINT64_T __pyx_typedict_guard = __Pyx_get_tp_dict_version(((PyObject *)__pyx_v_self));
       #endif
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_preprocess_batch); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 464, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_preprocess_batch); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 465, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       if (!__Pyx_IsSameCFunction(__pyx_t_1, (void(*)(void)) __pyx_pw_17IndicTransToolkit_9processor_14IndicProcessor_3preprocess_batch)) {
         __Pyx_XDECREF(__pyx_r);
         __pyx_t_3 = NULL;
         __Pyx_INCREF(__pyx_t_1);
         __pyx_t_4 = __pyx_t_1; 
-        __pyx_t_5 = __Pyx_PyBool_FromLong(__pyx_v_is_target); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 464, __pyx_L1_error)
+        __pyx_t_5 = __Pyx_PyBool_FromLong(__pyx_v_is_target); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 465, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_5);
-        __pyx_t_6 = __Pyx_PyBool_FromLong(__pyx_v_visualize); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 464, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyBool_FromLong(__pyx_v_visualize); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 465, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
         __pyx_t_7 = 1;
         #if CYTHON_UNPACK_METHODS
@@ -7884,10 +7898,10 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 464, __pyx_L1_error)
+          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 465, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_2);
         }
-        if (!(likely(PyList_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("list", __pyx_t_2))) __PYX_ERR(0, 464, __pyx_L1_error)
+        if (!(likely(PyList_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("list", __pyx_t_2))) __PYX_ERR(0, 465, __pyx_L1_error)
         __pyx_r = ((PyObject*)__pyx_t_2);
         __pyx_t_2 = 0;
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
@@ -7906,7 +7920,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
     #endif
   }
 
-  /* "IndicTransToolkit/processor.pyx":476
+  /* "IndicTransToolkit/processor.pyx":477
  *         This is exposed for external use.
  *         """
  *         cdef object normalizer = None             # <<<<<<<<<<<<<<
@@ -7916,7 +7930,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
   __Pyx_INCREF(Py_None);
   __pyx_v_normalizer = Py_None;
 
-  /* "IndicTransToolkit/processor.pyx":477
+  /* "IndicTransToolkit/processor.pyx":478
  *         """
  *         cdef object normalizer = None
  *         cdef str iso_code = self._flores_codes.get(src_lang, "hi")             # <<<<<<<<<<<<<<
@@ -7925,15 +7939,15 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
 */
   if (unlikely(__pyx_v_self->_flores_codes == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "get");
-    __PYX_ERR(0, 477, __pyx_L1_error)
+    __PYX_ERR(0, 478, __pyx_L1_error)
   }
-  __pyx_t_1 = __Pyx_PyDict_GetItemDefault(__pyx_v_self->_flores_codes, __pyx_v_src_lang, __pyx_mstate_global->__pyx_n_u_hi); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 477, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_GetItemDefault(__pyx_v_self->_flores_codes, __pyx_v_src_lang, __pyx_mstate_global->__pyx_n_u_hi); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 478, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 477, __pyx_L1_error)
+  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 478, __pyx_L1_error)
   __pyx_v_iso_code = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":481
+  /* "IndicTransToolkit/processor.pyx":482
  *         cdef list results
  *         cdef int i
  *         cdef int n = len(batch)             # <<<<<<<<<<<<<<
@@ -7942,22 +7956,22 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
 */
   if (unlikely(__pyx_v_batch == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "object of type 'NoneType' has no len()");
-    __PYX_ERR(0, 481, __pyx_L1_error)
+    __PYX_ERR(0, 482, __pyx_L1_error)
   }
-  __pyx_t_8 = __Pyx_PyList_GET_SIZE(__pyx_v_batch); if (unlikely(__pyx_t_8 == ((Py_ssize_t)-1))) __PYX_ERR(0, 481, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyList_GET_SIZE(__pyx_v_batch); if (unlikely(__pyx_t_8 == ((Py_ssize_t)-1))) __PYX_ERR(0, 482, __pyx_L1_error)
   __pyx_v_n = __pyx_t_8;
 
-  /* "IndicTransToolkit/processor.pyx":483
+  /* "IndicTransToolkit/processor.pyx":484
  *         cdef int n = len(batch)
  * 
  *         if src_lang != "eng_Latn":             # <<<<<<<<<<<<<<
  *             normalizer = IndicNormalizerFactory().get_normalizer(iso_code)
  * 
 */
-  __pyx_t_9 = (__Pyx_PyUnicode_Equals(__pyx_v_src_lang, __pyx_mstate_global->__pyx_n_u_eng_Latn, Py_NE)); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 483, __pyx_L1_error)
+  __pyx_t_9 = (__Pyx_PyUnicode_Equals(__pyx_v_src_lang, __pyx_mstate_global->__pyx_n_u_eng_Latn, Py_NE)); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 484, __pyx_L1_error)
   if (__pyx_t_9) {
 
-    /* "IndicTransToolkit/processor.pyx":484
+    /* "IndicTransToolkit/processor.pyx":485
  * 
  *         if src_lang != "eng_Latn":
  *             normalizer = IndicNormalizerFactory().get_normalizer(iso_code)             # <<<<<<<<<<<<<<
@@ -7965,7 +7979,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
  *         if visualize:
 */
     __pyx_t_6 = NULL;
-    __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_IndicNormalizerFactory); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 484, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_IndicNormalizerFactory); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 485, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_7 = 1;
     #if CYTHON_UNPACK_METHODS
@@ -7984,7 +7998,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
       __pyx_t_4 = __Pyx_PyObject_FastCall(__pyx_t_5, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 484, __pyx_L1_error)
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 485, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
     }
     __pyx_t_2 = __pyx_t_4;
@@ -7995,13 +8009,13 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_get_normalizer, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 484, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 485, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF_SET(__pyx_v_normalizer, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":483
+    /* "IndicTransToolkit/processor.pyx":484
  *         cdef int n = len(batch)
  * 
  *         if src_lang != "eng_Latn":             # <<<<<<<<<<<<<<
@@ -8010,7 +8024,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
 */
   }
 
-  /* "IndicTransToolkit/processor.pyx":486
+  /* "IndicTransToolkit/processor.pyx":487
  *             normalizer = IndicNormalizerFactory().get_normalizer(iso_code)
  * 
  *         if visualize:             # <<<<<<<<<<<<<<
@@ -8019,7 +8033,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
 */
   if (__pyx_v_visualize) {
 
-    /* "IndicTransToolkit/processor.pyx":487
+    /* "IndicTransToolkit/processor.pyx":488
  * 
  *         if visualize:
  *             iterator = tqdm(batch, total=n, desc=f" | > Pre-processing {src_lang}", unit="line")             # <<<<<<<<<<<<<<
@@ -8027,13 +8041,13 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
  *             iterator = batch
 */
     __pyx_t_4 = NULL;
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_tqdm); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 487, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_tqdm); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 488, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_5 = __Pyx_PyLong_From_int(__pyx_v_n); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 487, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyLong_From_int(__pyx_v_n); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 488, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_6 = __Pyx_PyUnicode_Unicode(__pyx_v_src_lang); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 487, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyUnicode_Unicode(__pyx_v_src_lang); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 488, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
-    __pyx_t_3 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_kp_u_Pre_processing, __pyx_t_6); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 487, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_kp_u_Pre_processing, __pyx_t_6); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 488, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     __pyx_t_7 = 1;
@@ -8050,24 +8064,24 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
     #endif
     {
       PyObject *__pyx_callargs[2 + ((CYTHON_VECTORCALL) ? 3 : 0)] = {__pyx_t_4, __pyx_v_batch};
-      __pyx_t_6 = __Pyx_MakeVectorcallBuilderKwds(3); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 487, __pyx_L1_error)
+      __pyx_t_6 = __Pyx_MakeVectorcallBuilderKwds(3); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 488, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_total, __pyx_t_5, __pyx_t_6, __pyx_callargs+2, 0) < 0) __PYX_ERR(0, 487, __pyx_L1_error)
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_desc, __pyx_t_3, __pyx_t_6, __pyx_callargs+2, 1) < 0) __PYX_ERR(0, 487, __pyx_L1_error)
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_unit, __pyx_mstate_global->__pyx_n_u_line, __pyx_t_6, __pyx_callargs+2, 2) < 0) __PYX_ERR(0, 487, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_total, __pyx_t_5, __pyx_t_6, __pyx_callargs+2, 0) < 0) __PYX_ERR(0, 488, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_desc, __pyx_t_3, __pyx_t_6, __pyx_callargs+2, 1) < 0) __PYX_ERR(0, 488, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_unit, __pyx_mstate_global->__pyx_n_u_line, __pyx_t_6, __pyx_callargs+2, 2) < 0) __PYX_ERR(0, 488, __pyx_L1_error)
       __pyx_t_1 = __Pyx_Object_Vectorcall_CallFromBuilder(__pyx_t_2, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_6);
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 487, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 488, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __pyx_v_iterator = __pyx_t_1;
     __pyx_t_1 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":486
+    /* "IndicTransToolkit/processor.pyx":487
  *             normalizer = IndicNormalizerFactory().get_normalizer(iso_code)
  * 
  *         if visualize:             # <<<<<<<<<<<<<<
@@ -8077,7 +8091,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
     goto __pyx_L4;
   }
 
-  /* "IndicTransToolkit/processor.pyx":489
+  /* "IndicTransToolkit/processor.pyx":490
  *             iterator = tqdm(batch, total=n, desc=f" | > Pre-processing {src_lang}", unit="line")
  *         else:
  *             iterator = batch             # <<<<<<<<<<<<<<
@@ -8090,7 +8104,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
   }
   __pyx_L4:;
 
-  /* "IndicTransToolkit/processor.pyx":491
+  /* "IndicTransToolkit/processor.pyx":492
  *             iterator = batch
  * 
  *         return [self._preprocess(s, src_lang, tgt_lang, normalizer, is_target) for s in iterator]             # <<<<<<<<<<<<<<
@@ -8099,16 +8113,16 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
 */
   __Pyx_XDECREF(__pyx_r);
   { /* enter inner scope */
-    __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 491, __pyx_L7_error)
+    __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 492, __pyx_L7_error)
     __Pyx_GOTREF(__pyx_t_1);
     if (likely(PyList_CheckExact(__pyx_v_iterator)) || PyTuple_CheckExact(__pyx_v_iterator)) {
       __pyx_t_2 = __pyx_v_iterator; __Pyx_INCREF(__pyx_t_2);
       __pyx_t_8 = 0;
       __pyx_t_10 = NULL;
     } else {
-      __pyx_t_8 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_v_iterator); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 491, __pyx_L7_error)
+      __pyx_t_8 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_v_iterator); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 492, __pyx_L7_error)
       __Pyx_GOTREF(__pyx_t_2);
-      __pyx_t_10 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 491, __pyx_L7_error)
+      __pyx_t_10 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 492, __pyx_L7_error)
     }
     for (;;) {
       if (likely(!__pyx_t_10)) {
@@ -8116,7 +8130,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
           {
             Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
             #if !CYTHON_ASSUME_SAFE_SIZE
-            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 491, __pyx_L7_error)
+            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 492, __pyx_L7_error)
             #endif
             if (__pyx_t_8 >= __pyx_temp) break;
           }
@@ -8126,7 +8140,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
           {
             Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
             #if !CYTHON_ASSUME_SAFE_SIZE
-            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 491, __pyx_L7_error)
+            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 492, __pyx_L7_error)
             #endif
             if (__pyx_t_8 >= __pyx_temp) break;
           }
@@ -8137,13 +8151,13 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
           #endif
           ++__pyx_t_8;
         }
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 491, __pyx_L7_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 492, __pyx_L7_error)
       } else {
         __pyx_t_6 = __pyx_t_10(__pyx_t_2);
         if (unlikely(!__pyx_t_6)) {
           PyObject* exc_type = PyErr_Occurred();
           if (exc_type) {
-            if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 491, __pyx_L7_error)
+            if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 492, __pyx_L7_error)
             PyErr_Clear();
           }
           break;
@@ -8152,10 +8166,10 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
       __Pyx_GOTREF(__pyx_t_6);
       __Pyx_XDECREF_SET(__pyx_7genexpr__pyx_v_s, __pyx_t_6);
       __pyx_t_6 = 0;
-      if (!(likely(PyUnicode_CheckExact(__pyx_7genexpr__pyx_v_s))||((__pyx_7genexpr__pyx_v_s) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_7genexpr__pyx_v_s))) __PYX_ERR(0, 491, __pyx_L7_error)
-      __pyx_t_6 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_preprocess(__pyx_v_self, ((PyObject*)__pyx_7genexpr__pyx_v_s), __pyx_v_src_lang, __pyx_v_tgt_lang, __pyx_v_normalizer, __pyx_v_is_target); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 491, __pyx_L7_error)
+      if (!(likely(PyUnicode_CheckExact(__pyx_7genexpr__pyx_v_s))||((__pyx_7genexpr__pyx_v_s) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_7genexpr__pyx_v_s))) __PYX_ERR(0, 492, __pyx_L7_error)
+      __pyx_t_6 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_preprocess(__pyx_v_self, ((PyObject*)__pyx_7genexpr__pyx_v_s), __pyx_v_src_lang, __pyx_v_tgt_lang, __pyx_v_normalizer, __pyx_v_is_target); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 492, __pyx_L7_error)
       __Pyx_GOTREF(__pyx_t_6);
-      if (unlikely(__Pyx_ListComp_Append(__pyx_t_1, (PyObject*)__pyx_t_6))) __PYX_ERR(0, 491, __pyx_L7_error)
+      if (unlikely(__Pyx_ListComp_Append(__pyx_t_1, (PyObject*)__pyx_t_6))) __PYX_ERR(0, 492, __pyx_L7_error)
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     }
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -8170,7 +8184,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_preproc
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "IndicTransToolkit/processor.pyx":464
+  /* "IndicTransToolkit/processor.pyx":465
  * 
  *     # Exposed Method: Preprocess a Batch of Sentences
  *     cpdef list preprocess_batch(             # <<<<<<<<<<<<<<
@@ -8242,36 +8256,36 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_batch,&__pyx_mstate_global->__pyx_n_u_src_lang,&__pyx_mstate_global->__pyx_n_u_tgt_lang,&__pyx_mstate_global->__pyx_n_u_is_target,&__pyx_mstate_global->__pyx_n_u_visualize,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 464, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 465, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  5:
         values[4] = __Pyx_ArgRef_FASTCALL(__pyx_args, 4);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 464, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 465, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  4:
         values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 464, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 465, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 464, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 465, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 464, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 465, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 464, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 465, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "preprocess_batch", 0) < 0) __PYX_ERR(0, 464, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "preprocess_batch", 0) < 0) __PYX_ERR(0, 465, __pyx_L3_error)
 
-      /* "IndicTransToolkit/processor.pyx":468
+      /* "IndicTransToolkit/processor.pyx":469
  *         List[str] batch,
  *         str src_lang,
  *         str tgt_lang=None,             # <<<<<<<<<<<<<<
@@ -8280,27 +8294,27 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
 */
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject*)Py_None));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("preprocess_batch", 0, 2, 5, i); __PYX_ERR(0, 464, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("preprocess_batch", 0, 2, 5, i); __PYX_ERR(0, 465, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  5:
         values[4] = __Pyx_ArgRef_FASTCALL(__pyx_args, 4);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 464, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 465, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  4:
         values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 464, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 465, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 464, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 465, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 464, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 465, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 464, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 465, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -8310,10 +8324,10 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
     __pyx_v_src_lang = ((PyObject*)values[1]);
     __pyx_v_tgt_lang = ((PyObject*)values[2]);
     if (values[3]) {
-      __pyx_v_is_target = __Pyx_PyObject_IsTrue(values[3]); if (unlikely((__pyx_v_is_target == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 469, __pyx_L3_error)
+      __pyx_v_is_target = __Pyx_PyObject_IsTrue(values[3]); if (unlikely((__pyx_v_is_target == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 470, __pyx_L3_error)
     } else {
 
-      /* "IndicTransToolkit/processor.pyx":469
+      /* "IndicTransToolkit/processor.pyx":470
  *         str src_lang,
  *         str tgt_lang=None,
  *         bint is_target=False,             # <<<<<<<<<<<<<<
@@ -8323,10 +8337,10 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __pyx_v_is_target = ((int)0);
     }
     if (values[4]) {
-      __pyx_v_visualize = __Pyx_PyObject_IsTrue(values[4]); if (unlikely((__pyx_v_visualize == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 470, __pyx_L3_error)
+      __pyx_v_visualize = __Pyx_PyObject_IsTrue(values[4]); if (unlikely((__pyx_v_visualize == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 471, __pyx_L3_error)
     } else {
 
-      /* "IndicTransToolkit/processor.pyx":470
+      /* "IndicTransToolkit/processor.pyx":471
  *         str tgt_lang=None,
  *         bint is_target=False,
  *         bint visualize=False             # <<<<<<<<<<<<<<
@@ -8338,7 +8352,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("preprocess_batch", 0, 2, 5, __pyx_nargs); __PYX_ERR(0, 464, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("preprocess_batch", 0, 2, 5, __pyx_nargs); __PYX_ERR(0, 465, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8349,12 +8363,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_batch), (&PyList_Type), 1, "batch", 1))) __PYX_ERR(0, 466, __pyx_L1_error)
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_src_lang), (&PyUnicode_Type), 1, "src_lang", 1))) __PYX_ERR(0, 467, __pyx_L1_error)
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_tgt_lang), (&PyUnicode_Type), 1, "tgt_lang", 1))) __PYX_ERR(0, 468, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_batch), (&PyList_Type), 1, "batch", 1))) __PYX_ERR(0, 467, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_src_lang), (&PyUnicode_Type), 1, "src_lang", 1))) __PYX_ERR(0, 468, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_tgt_lang), (&PyUnicode_Type), 1, "tgt_lang", 1))) __PYX_ERR(0, 469, __pyx_L1_error)
   __pyx_r = __pyx_pf_17IndicTransToolkit_9processor_14IndicProcessor_2preprocess_batch(((struct __pyx_obj_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self), __pyx_v_batch, __pyx_v_src_lang, __pyx_v_tgt_lang, __pyx_v_is_target, __pyx_v_visualize);
 
-  /* "IndicTransToolkit/processor.pyx":464
+  /* "IndicTransToolkit/processor.pyx":465
  * 
  *     # Exposed Method: Preprocess a Batch of Sentences
  *     cpdef list preprocess_batch(             # <<<<<<<<<<<<<<
@@ -8393,7 +8407,7 @@ static PyObject *__pyx_pf_17IndicTransToolkit_9processor_14IndicProcessor_2prepr
   __pyx_t_2.tgt_lang = __pyx_v_tgt_lang;
   __pyx_t_2.is_target = __pyx_v_is_target;
   __pyx_t_2.visualize = __pyx_v_visualize;
-  __pyx_t_1 = __pyx_vtabptr_17IndicTransToolkit_9processor_IndicProcessor->preprocess_batch(__pyx_v_self, __pyx_v_batch, __pyx_v_src_lang, 1, &__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 464, __pyx_L1_error)
+  __pyx_t_1 = __pyx_vtabptr_17IndicTransToolkit_9processor_IndicProcessor->preprocess_batch(__pyx_v_self, __pyx_v_batch, __pyx_v_src_lang, 1, &__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 465, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
@@ -8410,7 +8424,7 @@ static PyObject *__pyx_pf_17IndicTransToolkit_9processor_14IndicProcessor_2prepr
   return __pyx_r;
 }
 
-/* "IndicTransToolkit/processor.pyx":494
+/* "IndicTransToolkit/processor.pyx":495
  * 
  *     # Exposed Method: Postprocess a Batch of Sentences
  *     cpdef list postprocess_batch(             # <<<<<<<<<<<<<<
@@ -8428,7 +8442,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
 static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postprocess_batch(struct __pyx_obj_17IndicTransToolkit_9processor_IndicProcessor *__pyx_v_self, PyObject *__pyx_v_sents, int __pyx_skip_dispatch, struct __pyx_opt_args_17IndicTransToolkit_9processor_14IndicProcessor_postprocess_batch *__pyx_optional_args) {
   PyObject *__pyx_v_lang = ((PyObject*)__pyx_mstate_global->__pyx_n_u_hin_Deva);
 
-  /* "IndicTransToolkit/processor.pyx":498
+  /* "IndicTransToolkit/processor.pyx":499
  *         List[str] sents,
  *         str lang="hin_Deva",
  *         bint visualize=False,             # <<<<<<<<<<<<<<
@@ -8480,7 +8494,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
     }
   }
 
-  /* "IndicTransToolkit/processor.pyx":494
+  /* "IndicTransToolkit/processor.pyx":495
  * 
  *     # Exposed Method: Postprocess a Batch of Sentences
  *     cpdef list postprocess_batch(             # <<<<<<<<<<<<<<
@@ -8503,16 +8517,16 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
     if (unlikely(!__Pyx_object_dict_version_matches(((PyObject *)__pyx_v_self), __pyx_tp_dict_version, __pyx_obj_dict_version))) {
       PY_UINT64_T __pyx_typedict_guard = __Pyx_get_tp_dict_version(((PyObject *)__pyx_v_self));
       #endif
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_postprocess_batch); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 494, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_postprocess_batch); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 495, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       if (!__Pyx_IsSameCFunction(__pyx_t_1, (void(*)(void)) __pyx_pw_17IndicTransToolkit_9processor_14IndicProcessor_5postprocess_batch)) {
         __Pyx_XDECREF(__pyx_r);
         __pyx_t_3 = NULL;
         __Pyx_INCREF(__pyx_t_1);
         __pyx_t_4 = __pyx_t_1; 
-        __pyx_t_5 = __Pyx_PyBool_FromLong(__pyx_v_visualize); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 494, __pyx_L1_error)
+        __pyx_t_5 = __Pyx_PyBool_FromLong(__pyx_v_visualize); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 495, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_5);
-        __pyx_t_6 = __Pyx_PyLong_From_int(__pyx_v_num_return_sequences); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 494, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyLong_From_int(__pyx_v_num_return_sequences); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 495, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
         __pyx_t_7 = 1;
         #if CYTHON_UNPACK_METHODS
@@ -8533,10 +8547,10 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 494, __pyx_L1_error)
+          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 495, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_2);
         }
-        if (!(likely(PyList_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("list", __pyx_t_2))) __PYX_ERR(0, 494, __pyx_L1_error)
+        if (!(likely(PyList_CheckExact(__pyx_t_2))||((__pyx_t_2) == Py_None) || __Pyx_RaiseUnexpectedTypeError("list", __pyx_t_2))) __PYX_ERR(0, 495, __pyx_L1_error)
         __pyx_r = ((PyObject*)__pyx_t_2);
         __pyx_t_2 = 0;
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
@@ -8555,31 +8569,31 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
     #endif
   }
 
-  /* "IndicTransToolkit/processor.pyx":513
+  /* "IndicTransToolkit/processor.pyx":514
  *         """
  *         cdef object iterator
  *         cdef list results = []             # <<<<<<<<<<<<<<
  *         cdef list placeholder_maps = []
  *         cdef dict current_map
 */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 513, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 514, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_results = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":514
+  /* "IndicTransToolkit/processor.pyx":515
  *         cdef object iterator
  *         cdef list results = []
  *         cdef list placeholder_maps = []             # <<<<<<<<<<<<<<
  *         cdef dict current_map
  *         cdef int i, j
 */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 514, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 515, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_placeholder_maps = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":517
+  /* "IndicTransToolkit/processor.pyx":518
  *         cdef dict current_map
  *         cdef int i, j
  *         cdef int n = len(sents)             # <<<<<<<<<<<<<<
@@ -8588,12 +8602,12 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
 */
   if (unlikely(__pyx_v_sents == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "object of type 'NoneType' has no len()");
-    __PYX_ERR(0, 517, __pyx_L1_error)
+    __PYX_ERR(0, 518, __pyx_L1_error)
   }
-  __pyx_t_8 = __Pyx_PyList_GET_SIZE(__pyx_v_sents); if (unlikely(__pyx_t_8 == ((Py_ssize_t)-1))) __PYX_ERR(0, 517, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyList_GET_SIZE(__pyx_v_sents); if (unlikely(__pyx_t_8 == ((Py_ssize_t)-1))) __PYX_ERR(0, 518, __pyx_L1_error)
   __pyx_v_n = __pyx_t_8;
 
-  /* "IndicTransToolkit/processor.pyx":518
+  /* "IndicTransToolkit/processor.pyx":519
  *         cdef int i, j
  *         cdef int n = len(sents)
  *         cdef int num_inputs = n // num_return_sequences             # <<<<<<<<<<<<<<
@@ -8602,7 +8616,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
 */
   __pyx_v_num_inputs = (__pyx_v_n / __pyx_v_num_return_sequences);
 
-  /* "IndicTransToolkit/processor.pyx":521
+  /* "IndicTransToolkit/processor.pyx":522
  * 
  *         # First, collect all placeholder maps from the queue
  *         for i in range(num_inputs):             # <<<<<<<<<<<<<<
@@ -8614,7 +8628,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
   for (__pyx_t_11 = 0; __pyx_t_11 < __pyx_t_10; __pyx_t_11+=1) {
     __pyx_v_i = __pyx_t_11;
 
-    /* "IndicTransToolkit/processor.pyx":522
+    /* "IndicTransToolkit/processor.pyx":523
  *         # First, collect all placeholder maps from the queue
  *         for i in range(num_inputs):
  *             placeholder_maps.append(self._placeholder_entity_maps.get())             # <<<<<<<<<<<<<<
@@ -8628,14 +8642,14 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
       PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 522, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 523, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
-    __pyx_t_12 = __Pyx_PyList_Append(__pyx_v_placeholder_maps, __pyx_t_1); if (unlikely(__pyx_t_12 == ((int)-1))) __PYX_ERR(0, 522, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyList_Append(__pyx_v_placeholder_maps, __pyx_t_1); if (unlikely(__pyx_t_12 == ((int)-1))) __PYX_ERR(0, 523, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   }
 
-  /* "IndicTransToolkit/processor.pyx":524
+  /* "IndicTransToolkit/processor.pyx":525
  *             placeholder_maps.append(self._placeholder_entity_maps.get())
  * 
  *         if visualize:             # <<<<<<<<<<<<<<
@@ -8644,7 +8658,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
 */
   if (__pyx_v_visualize) {
 
-    /* "IndicTransToolkit/processor.pyx":525
+    /* "IndicTransToolkit/processor.pyx":526
  * 
  *         if visualize:
  *             iterator = tqdm(enumerate(sents), total=n, desc=f" | > Post-processing {lang}", unit="line")             # <<<<<<<<<<<<<<
@@ -8652,7 +8666,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
  *             iterator = enumerate(sents)
 */
     __pyx_t_2 = NULL;
-    __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_tqdm); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 525, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_tqdm); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 526, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __pyx_t_5 = NULL;
     __Pyx_INCREF(__pyx_builtin_enumerate);
@@ -8663,14 +8677,14 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
       __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 525, __pyx_L1_error)
+      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 526, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
     }
-    __pyx_t_3 = __Pyx_PyLong_From_int(__pyx_v_n); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 525, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyLong_From_int(__pyx_v_n); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 526, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    __pyx_t_5 = __Pyx_PyUnicode_Unicode(__pyx_v_lang); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 525, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyUnicode_Unicode(__pyx_v_lang); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 526, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_13 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_kp_u_Post_processing, __pyx_t_5); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 525, __pyx_L1_error)
+    __pyx_t_13 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_kp_u_Post_processing, __pyx_t_5); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 526, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_13);
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     __pyx_t_7 = 1;
@@ -8687,11 +8701,11 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
     #endif
     {
       PyObject *__pyx_callargs[2 + ((CYTHON_VECTORCALL) ? 3 : 0)] = {__pyx_t_2, __pyx_t_6};
-      __pyx_t_5 = __Pyx_MakeVectorcallBuilderKwds(3); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 525, __pyx_L1_error)
+      __pyx_t_5 = __Pyx_MakeVectorcallBuilderKwds(3); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 526, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_total, __pyx_t_3, __pyx_t_5, __pyx_callargs+2, 0) < 0) __PYX_ERR(0, 525, __pyx_L1_error)
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_desc, __pyx_t_13, __pyx_t_5, __pyx_callargs+2, 1) < 0) __PYX_ERR(0, 525, __pyx_L1_error)
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_unit, __pyx_mstate_global->__pyx_n_u_line, __pyx_t_5, __pyx_callargs+2, 2) < 0) __PYX_ERR(0, 525, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_total, __pyx_t_3, __pyx_t_5, __pyx_callargs+2, 0) < 0) __PYX_ERR(0, 526, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_desc, __pyx_t_13, __pyx_t_5, __pyx_callargs+2, 1) < 0) __PYX_ERR(0, 526, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_unit, __pyx_mstate_global->__pyx_n_u_line, __pyx_t_5, __pyx_callargs+2, 2) < 0) __PYX_ERR(0, 526, __pyx_L1_error)
       __pyx_t_1 = __Pyx_Object_Vectorcall_CallFromBuilder(__pyx_t_4, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_5);
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -8699,13 +8713,13 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
       __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 525, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 526, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __pyx_v_iterator = __pyx_t_1;
     __pyx_t_1 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":524
+    /* "IndicTransToolkit/processor.pyx":525
  *             placeholder_maps.append(self._placeholder_entity_maps.get())
  * 
  *         if visualize:             # <<<<<<<<<<<<<<
@@ -8715,7 +8729,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
     goto __pyx_L5;
   }
 
-  /* "IndicTransToolkit/processor.pyx":527
+  /* "IndicTransToolkit/processor.pyx":528
  *             iterator = tqdm(enumerate(sents), total=n, desc=f" | > Post-processing {lang}", unit="line")
  *         else:
  *             iterator = enumerate(sents)             # <<<<<<<<<<<<<<
@@ -8732,7 +8746,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_5, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 527, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 528, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __pyx_v_iterator = __pyx_t_1;
@@ -8740,7 +8754,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
   }
   __pyx_L5:;
 
-  /* "IndicTransToolkit/processor.pyx":530
+  /* "IndicTransToolkit/processor.pyx":531
  * 
  *         # Process each sentence with the appropriate placeholder map
  *         for i, sent in iterator:             # <<<<<<<<<<<<<<
@@ -8752,9 +8766,9 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
     __pyx_t_8 = 0;
     __pyx_t_14 = NULL;
   } else {
-    __pyx_t_8 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_v_iterator); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 530, __pyx_L1_error)
+    __pyx_t_8 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_v_iterator); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 531, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_14 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 530, __pyx_L1_error)
+    __pyx_t_14 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 531, __pyx_L1_error)
   }
   for (;;) {
     if (likely(!__pyx_t_14)) {
@@ -8762,7 +8776,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
         {
           Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 530, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 531, __pyx_L1_error)
           #endif
           if (__pyx_t_8 >= __pyx_temp) break;
         }
@@ -8772,7 +8786,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
         {
           Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 530, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 531, __pyx_L1_error)
           #endif
           if (__pyx_t_8 >= __pyx_temp) break;
         }
@@ -8783,13 +8797,13 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
         #endif
         ++__pyx_t_8;
       }
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 530, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 531, __pyx_L1_error)
     } else {
       __pyx_t_5 = __pyx_t_14(__pyx_t_1);
       if (unlikely(!__pyx_t_5)) {
         PyObject* exc_type = PyErr_Occurred();
         if (exc_type) {
-          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 530, __pyx_L1_error)
+          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 531, __pyx_L1_error)
           PyErr_Clear();
         }
         break;
@@ -8802,7 +8816,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
       if (unlikely(size != 2)) {
         if (size > 2) __Pyx_RaiseTooManyValuesError(2);
         else if (size >= 0) __Pyx_RaiseNeedMoreValuesError(size);
-        __PYX_ERR(0, 530, __pyx_L1_error)
+        __PYX_ERR(0, 531, __pyx_L1_error)
       }
       #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
       if (likely(PyTuple_CheckExact(sequence))) {
@@ -8812,22 +8826,22 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
         __Pyx_INCREF(__pyx_t_13);
       } else {
         __pyx_t_4 = __Pyx_PyList_GetItemRef(sequence, 0);
-        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 530, __pyx_L1_error)
+        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 531, __pyx_L1_error)
         __Pyx_XGOTREF(__pyx_t_4);
         __pyx_t_13 = __Pyx_PyList_GetItemRef(sequence, 1);
-        if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 530, __pyx_L1_error)
+        if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 531, __pyx_L1_error)
         __Pyx_XGOTREF(__pyx_t_13);
       }
       #else
-      __pyx_t_4 = __Pyx_PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 530, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 531, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
-      __pyx_t_13 = __Pyx_PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 530, __pyx_L1_error)
+      __pyx_t_13 = __Pyx_PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 531, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_13);
       #endif
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     } else {
       Py_ssize_t index = -1;
-      __pyx_t_3 = PyObject_GetIter(__pyx_t_5); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 530, __pyx_L1_error)
+      __pyx_t_3 = PyObject_GetIter(__pyx_t_5); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 531, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
       __pyx_t_15 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_3);
@@ -8835,7 +8849,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
       __Pyx_GOTREF(__pyx_t_4);
       index = 1; __pyx_t_13 = __pyx_t_15(__pyx_t_3); if (unlikely(!__pyx_t_13)) goto __pyx_L8_unpacking_failed;
       __Pyx_GOTREF(__pyx_t_13);
-      if (__Pyx_IternextUnpackEndCheck(__pyx_t_15(__pyx_t_3), 2) < 0) __PYX_ERR(0, 530, __pyx_L1_error)
+      if (__Pyx_IternextUnpackEndCheck(__pyx_t_15(__pyx_t_3), 2) < 0) __PYX_ERR(0, 531, __pyx_L1_error)
       __pyx_t_15 = NULL;
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
       goto __pyx_L9_unpacking_done;
@@ -8843,16 +8857,16 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
       __pyx_t_15 = NULL;
       if (__Pyx_IterFinish() == 0) __Pyx_RaiseNeedMoreValuesError(index);
-      __PYX_ERR(0, 530, __pyx_L1_error)
+      __PYX_ERR(0, 531, __pyx_L1_error)
       __pyx_L9_unpacking_done:;
     }
-    __pyx_t_9 = __Pyx_PyLong_As_int(__pyx_t_4); if (unlikely((__pyx_t_9 == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 530, __pyx_L1_error)
+    __pyx_t_9 = __Pyx_PyLong_As_int(__pyx_t_4); if (unlikely((__pyx_t_9 == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 531, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     __pyx_v_i = __pyx_t_9;
     __Pyx_XDECREF_SET(__pyx_v_sent, __pyx_t_13);
     __pyx_t_13 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":532
+    /* "IndicTransToolkit/processor.pyx":533
  *         for i, sent in iterator:
  *             # Determine which placeholder map to use
  *             map_idx = i // num_return_sequences             # <<<<<<<<<<<<<<
@@ -8861,7 +8875,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
 */
     __pyx_v_map_idx = (__pyx_v_i / __pyx_v_num_return_sequences);
 
-    /* "IndicTransToolkit/processor.pyx":533
+    /* "IndicTransToolkit/processor.pyx":534
  *             # Determine which placeholder map to use
  *             map_idx = i // num_return_sequences
  *             current_map = placeholder_maps[map_idx]             # <<<<<<<<<<<<<<
@@ -8870,11 +8884,11 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
 */
     __pyx_t_5 = __Pyx_PyList_GET_ITEM(__pyx_v_placeholder_maps, __pyx_v_map_idx);
     __Pyx_INCREF(__pyx_t_5);
-    if (!(likely(PyDict_CheckExact(__pyx_t_5))||((__pyx_t_5) == Py_None) || __Pyx_RaiseUnexpectedTypeError("dict", __pyx_t_5))) __PYX_ERR(0, 533, __pyx_L1_error)
+    if (!(likely(PyDict_CheckExact(__pyx_t_5))||((__pyx_t_5) == Py_None) || __Pyx_RaiseUnexpectedTypeError("dict", __pyx_t_5))) __PYX_ERR(0, 534, __pyx_L1_error)
     __Pyx_XDECREF_SET(__pyx_v_current_map, ((PyObject*)__pyx_t_5));
     __pyx_t_5 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":534
+    /* "IndicTransToolkit/processor.pyx":535
  *             map_idx = i // num_return_sequences
  *             current_map = placeholder_maps[map_idx]
  *             results.append(self._postprocess(sent, lang, current_map))             # <<<<<<<<<<<<<<
@@ -8883,12 +8897,12 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
 */
     __pyx_t_16.__pyx_n = 1;
     __pyx_t_16.placeholder_entity_map = __pyx_v_current_map;
-    __pyx_t_5 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_postprocess(__pyx_v_self, __pyx_v_sent, __pyx_v_lang, &__pyx_t_16); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 534, __pyx_L1_error)
+    __pyx_t_5 = ((struct __pyx_vtabstruct_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self->__pyx_vtab)->_postprocess(__pyx_v_self, __pyx_v_sent, __pyx_v_lang, &__pyx_t_16); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 535, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_12 = __Pyx_PyList_Append(__pyx_v_results, __pyx_t_5); if (unlikely(__pyx_t_12 == ((int)-1))) __PYX_ERR(0, 534, __pyx_L1_error)
+    __pyx_t_12 = __Pyx_PyList_Append(__pyx_v_results, __pyx_t_5); if (unlikely(__pyx_t_12 == ((int)-1))) __PYX_ERR(0, 535, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-    /* "IndicTransToolkit/processor.pyx":530
+    /* "IndicTransToolkit/processor.pyx":531
  * 
  *         # Process each sentence with the appropriate placeholder map
  *         for i, sent in iterator:             # <<<<<<<<<<<<<<
@@ -8898,14 +8912,14 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":536
+  /* "IndicTransToolkit/processor.pyx":537
  *             results.append(self._postprocess(sent, lang, current_map))
  * 
  *         self._placeholder_entity_maps.queue.clear()             # <<<<<<<<<<<<<<
  * 
  *         return results
 */
-  __pyx_t_13 = __Pyx_PyObject_GetAttrStr(__pyx_v_self->_placeholder_entity_maps, __pyx_mstate_global->__pyx_n_u_queue); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 536, __pyx_L1_error)
+  __pyx_t_13 = __Pyx_PyObject_GetAttrStr(__pyx_v_self->_placeholder_entity_maps, __pyx_mstate_global->__pyx_n_u_queue); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 537, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_13);
   __pyx_t_5 = __pyx_t_13;
   __Pyx_INCREF(__pyx_t_5);
@@ -8915,12 +8929,12 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_clear, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
     __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 536, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 537, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":538
+  /* "IndicTransToolkit/processor.pyx":539
  *         self._placeholder_entity_maps.queue.clear()
  * 
  *         return results             # <<<<<<<<<<<<<<
@@ -8930,7 +8944,7 @@ static PyObject *__pyx_f_17IndicTransToolkit_9processor_14IndicProcessor_postpro
   __pyx_r = __pyx_v_results;
   goto __pyx_L0;
 
-  /* "IndicTransToolkit/processor.pyx":494
+  /* "IndicTransToolkit/processor.pyx":495
  * 
  *     # Exposed Method: Postprocess a Batch of Sentences
  *     cpdef list postprocess_batch(             # <<<<<<<<<<<<<<
@@ -9003,51 +9017,51 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_sents,&__pyx_mstate_global->__pyx_n_u_lang,&__pyx_mstate_global->__pyx_n_u_visualize,&__pyx_mstate_global->__pyx_n_u_num_return_sequences,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 494, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 495, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  4:
         values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 494, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 495, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 494, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 495, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 494, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 495, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 494, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 495, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "postprocess_batch", 0) < 0) __PYX_ERR(0, 494, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "postprocess_batch", 0) < 0) __PYX_ERR(0, 495, __pyx_L3_error)
       if (!values[1]) values[1] = __Pyx_NewRef(((PyObject*)__pyx_mstate_global->__pyx_n_u_hin_Deva));
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("postprocess_batch", 0, 1, 4, i); __PYX_ERR(0, 494, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("postprocess_batch", 0, 1, 4, i); __PYX_ERR(0, 495, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  4:
         values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 494, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 495, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 494, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 495, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 494, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 495, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 494, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 495, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -9056,10 +9070,10 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
     __pyx_v_sents = ((PyObject*)values[0]);
     __pyx_v_lang = ((PyObject*)values[1]);
     if (values[2]) {
-      __pyx_v_visualize = __Pyx_PyObject_IsTrue(values[2]); if (unlikely((__pyx_v_visualize == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 498, __pyx_L3_error)
+      __pyx_v_visualize = __Pyx_PyObject_IsTrue(values[2]); if (unlikely((__pyx_v_visualize == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 499, __pyx_L3_error)
     } else {
 
-      /* "IndicTransToolkit/processor.pyx":498
+      /* "IndicTransToolkit/processor.pyx":499
  *         List[str] sents,
  *         str lang="hin_Deva",
  *         bint visualize=False,             # <<<<<<<<<<<<<<
@@ -9069,14 +9083,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __pyx_v_visualize = ((int)0);
     }
     if (values[3]) {
-      __pyx_v_num_return_sequences = __Pyx_PyLong_As_int(values[3]); if (unlikely((__pyx_v_num_return_sequences == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 499, __pyx_L3_error)
+      __pyx_v_num_return_sequences = __Pyx_PyLong_As_int(values[3]); if (unlikely((__pyx_v_num_return_sequences == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 500, __pyx_L3_error)
     } else {
       __pyx_v_num_return_sequences = ((int)1);
     }
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("postprocess_batch", 0, 1, 4, __pyx_nargs); __PYX_ERR(0, 494, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("postprocess_batch", 0, 1, 4, __pyx_nargs); __PYX_ERR(0, 495, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -9087,11 +9101,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_sents), (&PyList_Type), 1, "sents", 1))) __PYX_ERR(0, 496, __pyx_L1_error)
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_lang), (&PyUnicode_Type), 1, "lang", 1))) __PYX_ERR(0, 497, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_sents), (&PyList_Type), 1, "sents", 1))) __PYX_ERR(0, 497, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_lang), (&PyUnicode_Type), 1, "lang", 1))) __PYX_ERR(0, 498, __pyx_L1_error)
   __pyx_r = __pyx_pf_17IndicTransToolkit_9processor_14IndicProcessor_4postprocess_batch(((struct __pyx_obj_17IndicTransToolkit_9processor_IndicProcessor *)__pyx_v_self), __pyx_v_sents, __pyx_v_lang, __pyx_v_visualize, __pyx_v_num_return_sequences);
 
-  /* "IndicTransToolkit/processor.pyx":494
+  /* "IndicTransToolkit/processor.pyx":495
  * 
  *     # Exposed Method: Postprocess a Batch of Sentences
  *     cpdef list postprocess_batch(             # <<<<<<<<<<<<<<
@@ -9130,7 +9144,7 @@ static PyObject *__pyx_pf_17IndicTransToolkit_9processor_14IndicProcessor_4postp
   __pyx_t_2.lang = __pyx_v_lang;
   __pyx_t_2.visualize = __pyx_v_visualize;
   __pyx_t_2.num_return_sequences = __pyx_v_num_return_sequences;
-  __pyx_t_1 = __pyx_vtabptr_17IndicTransToolkit_9processor_IndicProcessor->postprocess_batch(__pyx_v_self, __pyx_v_sents, 1, &__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 494, __pyx_L1_error)
+  __pyx_t_1 = __pyx_vtabptr_17IndicTransToolkit_9processor_IndicProcessor->postprocess_batch(__pyx_v_self, __pyx_v_sents, 1, &__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 495, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
@@ -10318,30 +10332,30 @@ __Pyx_RefNannySetupContext("PyInit_processor", 0);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":464
+  /* "IndicTransToolkit/processor.pyx":465
  * 
  *     # Exposed Method: Preprocess a Batch of Sentences
  *     cpdef list preprocess_batch(             # <<<<<<<<<<<<<<
  *         self,
  *         List[str] batch,
 */
-  __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_17IndicTransToolkit_9processor_14IndicProcessor_3preprocess_batch, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_IndicProcessor_preprocess_batch, NULL, __pyx_mstate_global->__pyx_n_u_IndicTransToolkit_processor, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 464, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_17IndicTransToolkit_9processor_14IndicProcessor_3preprocess_batch, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_IndicProcessor_preprocess_batch, NULL, __pyx_mstate_global->__pyx_n_u_IndicTransToolkit_processor, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 465, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[7]);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_17IndicTransToolkit_9processor_IndicProcessor, __pyx_mstate_global->__pyx_n_u_preprocess_batch, __pyx_t_3) < 0) __PYX_ERR(0, 464, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_17IndicTransToolkit_9processor_IndicProcessor, __pyx_mstate_global->__pyx_n_u_preprocess_batch, __pyx_t_3) < 0) __PYX_ERR(0, 465, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "IndicTransToolkit/processor.pyx":494
+  /* "IndicTransToolkit/processor.pyx":495
  * 
  *     # Exposed Method: Postprocess a Batch of Sentences
  *     cpdef list postprocess_batch(             # <<<<<<<<<<<<<<
  *         self,
  *         List[str] sents,
 */
-  __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_17IndicTransToolkit_9processor_14IndicProcessor_5postprocess_batch, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_IndicProcessor_postprocess_batch, NULL, __pyx_mstate_global->__pyx_n_u_IndicTransToolkit_processor, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 494, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_17IndicTransToolkit_9processor_14IndicProcessor_5postprocess_batch, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_IndicProcessor_postprocess_batch, NULL, __pyx_mstate_global->__pyx_n_u_IndicTransToolkit_processor, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 495, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_3, __pyx_mstate_global->__pyx_tuple[8]);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_17IndicTransToolkit_9processor_IndicProcessor, __pyx_mstate_global->__pyx_n_u_postprocess_batch, __pyx_t_3) < 0) __PYX_ERR(0, 494, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_17IndicTransToolkit_9processor_IndicProcessor, __pyx_mstate_global->__pyx_n_u_postprocess_batch, __pyx_t_3) < 0) __PYX_ERR(0, 495, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
   /* "(tree fragment)":1
@@ -10679,6 +10693,7 @@ static const __Pyx_StringTabEntry __pyx_string_tab[] = {
   {__pyx_k_enumerate, sizeof(__pyx_k_enumerate), 0, 1, 1}, /* PyObject cname: __pyx_n_u_enumerate */
   {__pyx_k_escape, sizeof(__pyx_k_escape), 0, 1, 1}, /* PyObject cname: __pyx_n_u_escape */
   {__pyx_k_findall, sizeof(__pyx_k_findall), 0, 1, 1}, /* PyObject cname: __pyx_n_u_findall */
+  {__pyx_k_fromkeys, sizeof(__pyx_k_fromkeys), 0, 1, 1}, /* PyObject cname: __pyx_n_u_fromkeys */
   {__pyx_k_func, sizeof(__pyx_k_func), 0, 1, 1}, /* PyObject cname: __pyx_n_u_func */
   {__pyx_k_gc, sizeof(__pyx_k_gc), 0, 1, 0}, /* PyObject cname: __pyx_kp_u_gc */
   {__pyx_k_get, sizeof(__pyx_k_get), 0, 1, 1}, /* PyObject cname: __pyx_n_u_get */
@@ -10808,7 +10823,7 @@ static int __Pyx_InitStrings(__Pyx_StringTabEntry const *t, PyObject **target, c
 static int __Pyx_InitCachedBuiltins(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   __pyx_builtin_range = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_range); if (!__pyx_builtin_range) __PYX_ERR(0, 145, __pyx_L1_error)
-  __pyx_builtin_enumerate = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_enumerate); if (!__pyx_builtin_enumerate) __PYX_ERR(0, 525, __pyx_L1_error)
+  __pyx_builtin_enumerate = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_enumerate); if (!__pyx_builtin_enumerate) __PYX_ERR(0, 526, __pyx_L1_error)
   __pyx_builtin_TypeError = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_TypeError); if (!__pyx_builtin_TypeError) __PYX_ERR(1, 2, __pyx_L1_error)
   return 0;
   __pyx_L1_error:;
@@ -10821,94 +10836,94 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   __Pyx_RefNannySetupContext("__Pyx_InitCachedConstants", 0);
 
-  /* "IndicTransToolkit/processor.pyx":325
+  /* "IndicTransToolkit/processor.pyx":326
  * 
  *         # Clean up any remaining placeholder artifacts
  *         text = re.sub(r"\s+", " ", text).replace(">/", ">").replace("]/", "]")             # <<<<<<<<<<<<<<
  *         self._placeholder_entity_maps.put(placeholder_entity_map)
  *         return text
 */
-  __pyx_mstate_global->__pyx_tuple[0] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__152, __pyx_mstate_global->__pyx_kp_u__144); if (unlikely(!__pyx_mstate_global->__pyx_tuple[0])) __PYX_ERR(0, 325, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[0] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__152, __pyx_mstate_global->__pyx_kp_u__144); if (unlikely(!__pyx_mstate_global->__pyx_tuple[0])) __PYX_ERR(0, 326, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[0]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[0]);
-  __pyx_mstate_global->__pyx_tuple[1] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__153, __pyx_mstate_global->__pyx_kp_u__146); if (unlikely(!__pyx_mstate_global->__pyx_tuple[1])) __PYX_ERR(0, 325, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[1] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__153, __pyx_mstate_global->__pyx_kp_u__146); if (unlikely(!__pyx_mstate_global->__pyx_tuple[1])) __PYX_ERR(0, 326, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[1]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[1]);
 
-  /* "IndicTransToolkit/processor.pyx":442
+  /* "IndicTransToolkit/processor.pyx":443
  *         if script_code in ["Arab", "Aran"]:
  *             sent = (
  *                 sent.replace(" ", "")             # <<<<<<<<<<<<<<
  *                     .replace(" ", "")
  *                     .replace(" ", "")
 */
-  __pyx_mstate_global->__pyx_tuple[2] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__157, __pyx_mstate_global->__pyx_kp_u__158); if (unlikely(!__pyx_mstate_global->__pyx_tuple[2])) __PYX_ERR(0, 442, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[2] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__157, __pyx_mstate_global->__pyx_kp_u__158); if (unlikely(!__pyx_mstate_global->__pyx_tuple[2])) __PYX_ERR(0, 443, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[2]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[2]);
 
-  /* "IndicTransToolkit/processor.pyx":443
+  /* "IndicTransToolkit/processor.pyx":444
  *             sent = (
  *                 sent.replace(" ", "")
  *                     .replace(" ", "")             # <<<<<<<<<<<<<<
  *                     .replace(" ", "")
  *                     .replace("", "")
 */
-  __pyx_mstate_global->__pyx_tuple[3] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__159, __pyx_mstate_global->__pyx_kp_u__160); if (unlikely(!__pyx_mstate_global->__pyx_tuple[3])) __PYX_ERR(0, 443, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[3] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__159, __pyx_mstate_global->__pyx_kp_u__160); if (unlikely(!__pyx_mstate_global->__pyx_tuple[3])) __PYX_ERR(0, 444, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[3]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[3]);
 
-  /* "IndicTransToolkit/processor.pyx":444
+  /* "IndicTransToolkit/processor.pyx":445
  *                 sent.replace(" ", "")
  *                     .replace(" ", "")
  *                     .replace(" ", "")             # <<<<<<<<<<<<<<
  *                     .replace("", "")
  *             )
 */
-  __pyx_mstate_global->__pyx_tuple[4] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__161, __pyx_mstate_global->__pyx_kp_u__162); if (unlikely(!__pyx_mstate_global->__pyx_tuple[4])) __PYX_ERR(0, 444, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[4] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__161, __pyx_mstate_global->__pyx_kp_u__162); if (unlikely(!__pyx_mstate_global->__pyx_tuple[4])) __PYX_ERR(0, 445, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[4]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[4]);
 
-  /* "IndicTransToolkit/processor.pyx":445
+  /* "IndicTransToolkit/processor.pyx":446
  *                     .replace(" ", "")
  *                     .replace(" ", "")
  *                     .replace("", "")             # <<<<<<<<<<<<<<
  *             )
  * 
 */
-  __pyx_mstate_global->__pyx_tuple[5] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__163, __pyx_mstate_global->__pyx_n_u__164); if (unlikely(!__pyx_mstate_global->__pyx_tuple[5])) __PYX_ERR(0, 445, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[5] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__163, __pyx_mstate_global->__pyx_n_u__164); if (unlikely(!__pyx_mstate_global->__pyx_tuple[5])) __PYX_ERR(0, 446, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[5]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[5]);
 
-  /* "IndicTransToolkit/processor.pyx":450
+  /* "IndicTransToolkit/processor.pyx":451
  *         # Oriya fix
  *         if lang_code == "ory":
  *             sent = sent.replace("", "")             # <<<<<<<<<<<<<<
  * 
  *         # Restore placeholders
 */
-  __pyx_mstate_global->__pyx_tuple[6] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__165, __pyx_mstate_global->__pyx_n_u__166); if (unlikely(!__pyx_mstate_global->__pyx_tuple[6])) __PYX_ERR(0, 450, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[6] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__165, __pyx_mstate_global->__pyx_n_u__166); if (unlikely(!__pyx_mstate_global->__pyx_tuple[6])) __PYX_ERR(0, 451, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[6]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[6]);
 
-  /* "IndicTransToolkit/processor.pyx":464
+  /* "IndicTransToolkit/processor.pyx":465
  * 
  *     # Exposed Method: Preprocess a Batch of Sentences
  *     cpdef list preprocess_batch(             # <<<<<<<<<<<<<<
  *         self,
  *         List[str] batch,
 */
-  __pyx_mstate_global->__pyx_tuple[7] = PyTuple_Pack(3, Py_None, Py_False, Py_False); if (unlikely(!__pyx_mstate_global->__pyx_tuple[7])) __PYX_ERR(0, 464, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[7] = PyTuple_Pack(3, Py_None, Py_False, Py_False); if (unlikely(!__pyx_mstate_global->__pyx_tuple[7])) __PYX_ERR(0, 465, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[7]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[7]);
 
-  /* "IndicTransToolkit/processor.pyx":494
+  /* "IndicTransToolkit/processor.pyx":495
  * 
  *     # Exposed Method: Postprocess a Batch of Sentences
  *     cpdef list postprocess_batch(             # <<<<<<<<<<<<<<
  *         self,
  *         List[str] sents,
 */
-  __pyx_mstate_global->__pyx_tuple[8] = PyTuple_Pack(3, __pyx_mstate_global->__pyx_n_u_hin_Deva, Py_False, __pyx_mstate_global->__pyx_int_1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[8])) __PYX_ERR(0, 494, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[8] = PyTuple_Pack(3, __pyx_mstate_global->__pyx_n_u_hin_Deva, Py_False, __pyx_mstate_global->__pyx_int_1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[8])) __PYX_ERR(0, 495, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[8]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[8]);
   __Pyx_RefNannyFinishContext();
@@ -10967,12 +10982,12 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
     __pyx_mstate_global->__pyx_codeobj_tab[0] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_IndicTransToolkit_processor_pyx, __pyx_mstate->__pyx_n_u_lambda, __pyx_k_JavQb_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[0])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {6, 0, 0, 6, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 464, 136};
+    const __Pyx_PyCode_New_function_description descr = {6, 0, 0, 6, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 465, 136};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_batch, __pyx_mstate->__pyx_n_u_src_lang, __pyx_mstate->__pyx_n_u_tgt_lang, __pyx_mstate->__pyx_n_u_is_target, __pyx_mstate->__pyx_n_u_visualize};
     __pyx_mstate_global->__pyx_codeobj_tab[1] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_IndicTransToolkit_processor_pyx, __pyx_mstate->__pyx_n_u_preprocess_batch, __pyx_k_A_D_d_Q_S_9Cq_r_1_t1G6_E_3K9TYYZ, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[1])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {5, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 494, 187};
+    const __Pyx_PyCode_New_function_description descr = {5, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 495, 187};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_sents, __pyx_mstate->__pyx_n_u_lang, __pyx_mstate->__pyx_n_u_visualize, __pyx_mstate->__pyx_n_u_num_return_sequences};
     __pyx_mstate_global->__pyx_codeobj_tab[2] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_IndicTransToolkit_processor_pyx, __pyx_mstate->__pyx_n_u_postprocess_batch, __pyx_k_A_A_Q_S_b_1_E_aq_G1D_A_Q_1_t1IQh, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[2])) goto bad;
   }
@@ -14342,57 +14357,6 @@ static PyObject* __Pyx__CallUnboundCMethod0(__Pyx_CachedCFunction* cfunc, PyObje
     if (unlikely(!cfunc->method) && unlikely(__Pyx_TryUnpackUnboundCMethod(cfunc) < 0)) return NULL;
     result = __Pyx_PyObject_CallOneArg(cfunc->method, self);
     return result;
-}
-
-/* set_iter */
-static CYTHON_INLINE PyObject* __Pyx_set_iterator(PyObject* iterable, int is_set,
-                                                  Py_ssize_t* p_orig_length, int* p_source_is_set) {
-#if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX < 0x030d0000
-    is_set = is_set || likely(PySet_CheckExact(iterable) || PyFrozenSet_CheckExact(iterable));
-    *p_source_is_set = is_set;
-    if (likely(is_set)) {
-        *p_orig_length = PySet_Size(iterable);
-        Py_INCREF(iterable);
-        return iterable;
-    }
-#else
-    CYTHON_UNUSED_VAR(is_set);
-    *p_source_is_set = 0;
-#endif
-    *p_orig_length = 0;
-    return PyObject_GetIter(iterable);
-}
-static CYTHON_INLINE int __Pyx_set_iter_next(
-        PyObject* iter_obj, Py_ssize_t orig_length,
-        Py_ssize_t* ppos, PyObject **value,
-        int source_is_set) {
-    if (!CYTHON_COMPILING_IN_CPYTHON || PY_VERSION_HEX >= 0x030d0000 || unlikely(!source_is_set)) {
-        *value = PyIter_Next(iter_obj);
-        if (unlikely(!*value)) {
-            return __Pyx_IterFinish();
-        }
-        CYTHON_UNUSED_VAR(orig_length);
-        CYTHON_UNUSED_VAR(ppos);
-        return 1;
-    }
-#if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX < 0x030d0000
-    if (unlikely(PySet_GET_SIZE(iter_obj) != orig_length)) {
-        PyErr_SetString(
-            PyExc_RuntimeError,
-            "set changed size during iteration");
-        return -1;
-    }
-    {
-        Py_hash_t hash;
-        int ret = _PySet_NextEntry(iter_obj, ppos, value, &hash);
-        assert (ret != -1);
-        if (likely(ret)) {
-            Py_INCREF(*value);
-            return 1;
-        }
-    }
-#endif
-    return 0;
 }
 
 /* CIntToDigits */

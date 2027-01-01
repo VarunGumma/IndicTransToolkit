@@ -21,7 +21,7 @@ dependencies = [
     "sacremoses",
     "transformers",
     "sacrebleu",
-    "indic-nlp-library-itt",
+    "indic-nlp-library-itt!=0.1.1",
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
